@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/newsletter-md/main/schema/newsletter-md.schema.json",
+  "title": "Newsletter",
+  "description": "One newsletter: a masthead, sections of articles, events, a callout and a footer with an unsubscribe link. It renders to a print newsletter, an email and a plain-text email.",
+  "type": "object",
+  "required": ["masthead", "sections", "footer"],
+  "additionalProperties": false,
+  "$defs": {
+    "text": { "type": "string", "minLength": 1 },
+    "url": { "type": "string", "description": "An http(s) or mailto: link, or a merge tag such as {{unsubscribe_url}}." },
+    "button": {
+      "type": "object",
+      "required": ["label", "url"],
+      "additionalProperties": false,
+      "properties": {
+        "label": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "url": { "$ref": "#/$defs/url" }
+      }
+    },
+    "image": {
+      "type": "object",
+      "required": ["src", "alt"],
+      "additionalProperties": false,
+      "properties": {
+        "src": { "type": "string", "minLength": 1, "description": "An https URL, a data:image URL, or a .png, .jpg, .gif or .webp path next to the JSON file." },
+        "alt": { "type": "string", "minLength": 1, "maxLength": 200, "description": "What the picture shows. Required." },
+        "caption": { "type": "string", "minLength": 1, "maxLength": 160 }
+      }
+    }
+  },
+  "properties": {
+    "$schema": { "type": "string" },
+    "lang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+      "default": "en",
+      "description": "BCP 47 language tag. Arabic, Hebrew, Persian and Urdu set the page right to left."
+    },
+    "theme": { "enum": ["parish", "school", "company", "neighbourhood", "literary"], "default": "company" },
+    "paper": { "enum": ["a4", "letter"], "default": "a4" },
+    "columns": { "enum": [2, 3], "default": 2 },
+    "preheader": { "type": "string", "maxLength": 140, "description": "The grey preview line some mail apps show after the subject." },
+    "masthead": {
+      "type": "object",
+      "required": ["title"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "tagline": { "type": "string", "minLength": 1, "maxLength": 140 },
+        "issue": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "date": { "type": "string", "minLength": 1, "maxLength": 40 }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": ["title", "articles"],
+        "additionalProperties": false,
+        "properties": {
+          "title": { "type": "string", "minLength": 1, "maxLength": 80 },
+          "articles": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 8,
+            "items": {
+              "type": "object",
+              "required": ["title", "body"],
+              "additionalProperties": false,
+              "properties": {
+                "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+                "byline": { "type": "string", "minLength": 1, "maxLength": 80 },
+                "body": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 2500,
+                  "description": "Tiny Markdown: paragraphs (blank line), **bold**, *italic*, [label](https://url), lists with \"- \" or \"1. \"."
+                },
+                "image": { "$ref": "#/$defs/image" },
+                "link": { "$ref": "#/$defs/button" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "events": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": ["title", "date"],
+        "additionalProperties": false,
+        "properties": {
+          "title": { "type": "string", "minLength": 1, "maxLength": 100 },
+          "date": { "type": "string", "minLength": 1, "maxLength": 40 },
+          "time": { "type": "string", "minLength": 1, "maxLength": 40 },
+          "place": { "type": "string", "minLength": 1, "maxLength": 80 },
+          "note": { "type": "string", "minLength": 1, "maxLength": 200 },
+          "url": { "$ref": "#/$defs/url" }
+        }
+      }
+    },
+    "callout": {
+      "type": "object",
+      "required": ["body"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "body": { "type": "string", "minLength": 1, "maxLength": 600 },
+        "button": { "$ref": "#/$defs/button" },
+        "placement": { "enum": ["top", "end"], "default": "top" }
+      }
+    },
+    "footer": {
+      "type": "object",
+      "required": ["unsubscribe_url"],
+      "additionalProperties": false,
+      "properties": {
+        "text": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "address": { "type": "string", "minLength": 1, "maxLength": 200, "description": "A postal address. Many countries require one in bulk email." },
+        "unsubscribe_url": { "$ref": "#/$defs/url", "description": "Where the reader unsubscribes. Use your mail tool's merge tag, such as {{unsubscribe_url}}, or a real https URL." },
+        "web_url": { "$ref": "#/$defs/url", "description": "Where the web copy lives. Adds a \"view in your browser\" line to the email." }
+      }
+    },
+    "labels": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Override the fixed words the engine prints.",
+      "properties": {
+        "events": { "type": "string", "maxLength": 80 },
+        "page": { "type": "string", "maxLength": 80 },
+        "of": { "type": "string", "maxLength": 80 },
+        "readMore": { "type": "string", "maxLength": 80 },
+        "viewInBrowser": { "type": "string", "maxLength": 80 },
+        "unsubscribe": { "type": "string", "maxLength": 80 }
+      }
+    }
+  }
+}

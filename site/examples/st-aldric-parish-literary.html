@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lantern · No. 14</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&amp;family=Noto+Naskh+Arabic:wght@400..700&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d8d9dc;padding:28px 12px;font-family:Georgia,serif}
+.pages{display:flex;flex-direction:column;align-items:center;gap:26px}
+.sheet{--fs:9.6pt;--mx:15mm;--mt:14mm;--mb:11mm;--gap:6mm;--ug:.85em;--rule:#999;
+  position:relative;flex:none;width:var(--page-w);height:calc(var(--page-h) - .3mm);overflow:hidden;display:flex;flex-direction:column;
+  padding:var(--mt) var(--mx) var(--mb);background:#fff;color:#111;font-size:var(--fs);line-height:1.42;
+  overflow-wrap:break-word;hyphens:auto;box-shadow:0 1px 3px rgba(0,0,0,.12),0 12px 34px rgba(0,0,0,.16)}
+.sheet.c3{--fs:8.8pt;--gap:5mm}
+.sheet-head{flex:none}
+.cols{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));grid-template-rows:minmax(0,1fr);column-gap:var(--gap);overflow:clip;overflow-clip-margin:3mm}
+.endband{flex:none;margin-top:3mm}
+.endband .u{padding-bottom:0}
+.col{position:relative;min-width:0}
+.col+.col::before{content:"";position:absolute;top:0;bottom:0;inset-inline-start:calc(var(--gap) / -2);border-inline-start:.2mm solid var(--rule);opacity:var(--rule-o,0)}
+.sheet-foot{flex:none;display:flex;justify-content:space-between;align-items:baseline;gap:6mm;font-size:.82em;padding-top:2.4mm}
+.u{display:flow-root;padding-bottom:var(--ug);break-inside:avoid}
+.u p+p,.u p+ul,.u ul+p{margin-top:.5em}
+.u ul,.u ol{padding-inline-start:1.3em}
+.u li+li{margin-top:.2em}
+.u a{color:inherit}
+.u-fig img{display:block;width:100%;height:30mm;object-fit:cover}
+.sheet.c3 .u-fig img{height:26mm}
+.u-fig figcaption{font-size:.82em;line-height:1.3;margin-top:1.2mm}
+.u-sec h2,.u-ah h3,.u-ev-title{overflow-wrap:break-word}
+.measure{position:absolute;left:0;top:0;visibility:hidden;overflow:visible}
+html[dir=rtl] .sheet *{letter-spacing:0!important;font-style:normal!important;font-variant:normal!important;text-transform:none!important}
+html[dir=rtl] .u-b.first p::first-letter{float:none!important;font:inherit!important;padding:0!important;color:inherit!important;line-height:inherit!important}
+.src{width:var(--page-w);margin:0 auto;padding:14mm;background:#fff;font-size:10pt;line-height:1.45}
+html.paged .src{display:none}
+@media print{
+  html,body{width:var(--page-w);background:none}
+  body{padding:0}
+  .pages{display:block}
+  .sheet{box-shadow:none;break-after:page;page-break-after:always}
+  .sheet:last-child{break-after:auto;page-break-after:auto}
+}
+
+.theme-literary{--fs:9.9pt;--rule:#15181b;--rule-o:.22;--gap:7mm;--ug:1em;color:#15181b;line-height:1.46;
+  font-family:"Newsreader","Iowan Old Style",Georgia,"Noto Naskh Arabic","Geeza Pro",serif}
+.theme-literary.c3{--fs:9.1pt;--gap:5.5mm}
+.theme-literary .mast{display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:6mm;border-top:1.2mm solid #15181b;padding-top:2.2mm}
+.theme-literary .mast-meta{order:1;align-self:stretch;display:flex;justify-content:space-between;font-size:.86em;letter-spacing:.2em;text-transform:uppercase;font-weight:600;padding-bottom:1.8mm;border-bottom:.2mm solid #15181b}
+.theme-literary .mast-title{order:2;font-family:"Fraunces",Georgia,serif;font-style:italic;font-weight:300;font-size:5em;line-height:.98;letter-spacing:-.025em;margin:5mm 0 1.8mm;font-variation-settings:"opsz" 144}
+.theme-literary .mast-tag{order:3;font-style:italic;font-size:1.12em;color:#5a6068;padding-bottom:4.5mm;border-bottom:.2mm solid #15181b;align-self:stretch}
+.theme-literary .run{display:flex;justify-content:space-between;align-items:baseline;border-bottom:.2mm solid #15181b;padding-bottom:1.4mm;margin-bottom:5mm;font-size:.88em;letter-spacing:.18em;text-transform:uppercase;font-weight:600}
+.theme-literary .run-title{font-family:"Fraunces",serif;font-style:italic;font-weight:400;text-transform:none;letter-spacing:0;font-size:1.3em}
+.theme-literary .sheet-foot{border-top:.2mm solid #15181b;margin-top:2.4mm;font-size:.86em;letter-spacing:.14em;text-transform:uppercase;color:#5a6068}
+.theme-literary .u-sec{padding-bottom:2.6mm}
+.theme-literary .u-sec h2{font-family:"Fraunces",Georgia,serif;font-style:italic;font-weight:400;font-size:1.85em;line-height:1.02;color:#0f4c5c;font-variation-settings:"opsz" 96}
+.theme-literary .u-sec h2::before{content:attr(data-r);display:block;font-family:"Newsreader",serif;font-style:normal;font-weight:600;font-size:.4em;letter-spacing:.3em;color:#5a6068;margin-bottom:.8em}
+.theme-literary .u-sec h2::after{content:"";display:block;width:12mm;border-top:.45mm solid #0f4c5c;margin-top:.5em}
+.theme-literary .u-ah h3{font-family:"Fraunces",Georgia,serif;font-weight:500;font-size:1.4em;line-height:1.1;font-variation-settings:"opsz" 72}
+.theme-literary .byline{font-size:.86em;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:#5a6068;margin-top:.5em}
+.theme-literary .u-ah{padding-bottom:.6em}
+.theme-literary .u-b p{text-align:justify;hyphens:auto}
+.theme-literary .u-b.first p::first-letter{font-family:"Fraunces",Georgia,serif;font-weight:400;font-size:3.7em;float:left;line-height:.78;padding:.07em .08em 0 0;color:#0f4c5c}
+.theme-literary .u-b ul,.theme-literary .u-b ol{padding-inline-start:0;list-style:none;counter-reset:n}
+.theme-literary .u-b li{position:relative;padding-inline-start:1.3em}
+.theme-literary .u-b ul li::before{content:"—";position:absolute;inset-inline-start:0;color:#0f4c5c}
+.theme-literary .u-b ol li{counter-increment:n}
+.theme-literary .u-b ol li::before{content:counter(n);position:absolute;inset-inline-start:0;font-family:"Fraunces",serif;font-style:italic;color:#0f4c5c}
+.theme-literary .u-fig img{height:34mm;filter:saturate(.9)}
+.theme-literary .u-fig figcaption{font-style:italic;color:#5a6068;padding-top:1mm;border-top:.2mm solid #15181b;margin-top:1.6mm}
+.theme-literary .u-more{font-style:italic;color:#0f4c5c}
+.theme-literary .u-more a{text-decoration:none;border-bottom:.2mm solid #0f4c5c}
+.theme-literary .url{font-size:.82em;color:#5a6068;font-style:normal;margin-inline-start:1.6mm}
+.theme-literary .u-ev{border-top:.2mm solid #15181b;padding-top:1.7mm}
+.theme-literary .ev-date{font-family:"Fraunces",serif;font-style:italic;color:#0f4c5c;font-size:1.1em}
+.theme-literary .ev-time{margin-inline-start:2.4mm;color:#5a6068;font-size:.92em;letter-spacing:.04em}
+.theme-literary .ev-title{font-family:"Fraunces",serif;font-weight:500;font-size:1.08em;line-height:1.15;margin-top:.15em}
+.theme-literary .ev-where,.theme-literary .ev-note{color:#5a6068;font-style:italic;font-size:.95em}
+.theme-literary .ev-url{font-size:.85em;color:#5a6068}
+.theme-literary .u-call .box{border-top:.45mm solid #15181b;border-bottom:.45mm solid #15181b;padding:4.6mm 1.5mm;text-align:center}
+.theme-literary .u-call h3{font-size:.84em;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:#0f4c5c;margin-bottom:.9em}
+.theme-literary .u-call p{font-family:"Fraunces",Georgia,serif;font-style:italic;font-size:1.18em;line-height:1.32;font-variation-settings:"opsz" 36}
+.theme-literary .call-link{margin-top:.9em;font-family:"Newsreader",serif!important;font-style:normal!important;font-size:.9em!important;letter-spacing:.12em;text-transform:uppercase}
+.theme-literary .u-end{border-top:.2mm solid #15181b;padding-top:2.4mm;text-align:center;font-style:italic;font-size:.9em;color:#5a6068}
+
+</style>
+</head>
+<body>
+<div class="pages" id="pages" data-page="Page" data-of="of"></div>
+<main class="src theme-literary" id="src" data-cols="2" data-theme="literary">
+<aside class="u u-call"><div class="box"><h3 dir="auto">Spring jumble sale</h3><p dir="auto">Saturday 20 March, 10:00 to 13:00, in the parish hall. Bring good clothes, books and toys to the hall porch on Friday evening between 18:00 and 19:30.</p><p class="call-link"><a href="https://example.com/aldric/jumble">Offer to help on the day</a> <span class="url">example.com/aldric/jumble</span></p></div></aside>
+<div class="u u-sec" data-keep="1" data-i="0"><h2 dir="auto" data-n="01" data-r="I"><span>From the vicarage</span></h2></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">A quiet road to Easter</h3><p class="byline" dir="auto">The Revd Helen Marsh, Vicar</p></div>
+<figure class="u u-fig" data-keep="1"><img src="data:image/png;base64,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" alt="An abstract picture of green hills under a low pale sun."><figcaption dir="auto">The view from the churchyard wall, drawn for this issue.</figcaption></figure>
+<div class="u u-b first"><p dir="auto">Lent is a good time to slow down. This year we will meet on Wednesday evenings for a short service of <strong>evening prayer</strong> with silence at its heart. There is no sermon and no singing, only the old words and a little time to think.</p></div>
+<div class="u u-b"><p dir="auto">If you cannot come on Wednesdays, the church stays open every weekday from 09:00 to 16:00 for quiet prayer. A volunteer will be at the back with a kettle and a listening ear.</p></div>
+<div class="u u-b"><p dir="auto">Thank you to everyone who helped to clear the churchyard in February. The snowdrops by the east wall are the best reward I can think of.</p></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">Services in March</h3></div>
+<div class="u u-b"><ul><li dir="auto"><strong>Sundays</strong>: Holy Communion at 08:00, Family Service at 10:30</li><li dir="auto"><strong>Wednesdays</strong>: Evening Prayer in Lent at 19:30</li><li dir="auto"><strong>Friday 26 March</strong>: Stations of the Cross at 12:00</li><li dir="auto"><strong>Palm Sunday, 28 March</strong>: Procession from the green at 10:15</li></ul></div>
+<div class="u u-more"><a href="https://example.com/aldric/holy-week" dir="auto">See the full Holy Week timetable</a> <span class="url">example.com/aldric/holy-week</span></div>
+<div class="u u-sec" data-keep="1" data-i="1"><h2 dir="auto" data-n="02" data-r="II"><span>Around the parish</span></h2></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">New rota for the church flowers</h3><p class="byline" dir="auto">Margaret Doyle, Flower Guild</p></div>
+<div class="u u-b first"><p dir="auto">The Flower Guild needs three more pairs of hands. We arrange the church on Friday mornings, and every arrangement is a small gift to the people who sit down on Sunday.</p></div>
+<div class="u u-b"><p dir="auto">You do not need to be an expert. Bring secateurs and an apron. We provide the vases, the foam and the tea.</p></div>
+<div class="u u-b"><p dir="auto">To join the rota, write your name in the book at the back of church or send a note to the Guild: <a href="mailto:flowers@example.com">flowers@example.com</a>.</p></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">The bell ringers are looking for learners</h3><p class="byline" dir="auto">Tobias Wren, Tower Captain</p></div>
+<figure class="u u-fig" data-keep="1"><img src="data:image/png;base64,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" alt="An abstract picture of neat rows of green plants in dark soil."><figcaption dir="auto">The churchyard vegetable plot, ready for planting.</figcaption></figure>
+<div class="u u-b first"><p dir="auto">Ringing is a puzzle you solve with your hands. We practise on Thursday evenings from 19:30 and we will teach you from scratch. Most people ring their first rounds within a month.</p></div>
+<div class="u u-b"><p dir="auto">You need to be able to climb a spiral stair and to listen. That is all.</p></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">Food bank corner</h3></div>
+<div class="u u-b first"><p dir="auto">The box in the porch is open all week. This month we are short of <strong>tinned fish, rice, tea and tinned tomatoes</strong>. Please do not leave glass jars.</p></div>
+<div class="u u-b"><p dir="auto">If you or a neighbour need a parcel, speak to the vicar or ring the parish office. Nobody will ask you why.</p></div>
+<div class="u u-sec" data-keep="1" data-i="2"><h2 dir="auto" data-n="03" data-r="III"><span>Our young people</span></h2></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">Messy Church returns</h3><p class="byline" dir="auto">Joanna Pike, Children&#39;s Worker</p></div>
+<div class="u u-b first"><p dir="auto">Messy Church is back on the first Saturday of the month at 15:30 in the hall. We make something, sing something and share a simple tea.</p></div>
+<div class="u u-b"><p dir="auto">This month the theme is <em>the garden</em>. Children should wear clothes that can get muddy. Grown-ups stay and join in; it is more fun that way.</p></div>
+<div class="u u-b"><p dir="auto">The Sunday group for ages 7 to 11 now meets in the vestry. They are working on a play for Easter morning and need a donkey. We have the costume. We do not yet have the donkey.</p></div>
+<div class="u u-sec u-ev-h" data-keep="1" data-i="3"><h2 dir="auto" data-n="04" data-r="IV"><span>What&#39;s on</span></h2></div>
+<div class="u u-ev" data-i="0"><p class="ev-when"><span class="ev-date" dir="auto">Sat 20 March</span><span class="ev-time" dir="auto">10:00 to 13:00</span></p><h4 class="ev-title" dir="auto">Jumble sale</h4><p class="ev-where" dir="auto">Parish hall</p><p class="ev-note" dir="auto">Tea and cake on sale at the back.</p></div>
+<div class="u u-ev" data-i="1"><p class="ev-when"><span class="ev-date" dir="auto">Fri 26 March</span><span class="ev-time" dir="auto">12:30</span></p><h4 class="ev-title" dir="auto">Lent lunch</h4><p class="ev-where" dir="auto">Parish hall</p><p class="ev-note" dir="auto">Soup and bread. Give what you would spend on lunch.</p></div>
+<div class="u u-ev" data-i="2"><p class="ev-when"><span class="ev-date" dir="auto">Sun 28 March</span><span class="ev-time" dir="auto">10:15</span></p><h4 class="ev-title" dir="auto">Palm Sunday procession</h4><p class="ev-where" dir="auto">Meet at the village green</p></div>
+<div class="u u-ev" data-i="3"><p class="ev-when"><span class="ev-date" dir="auto">Tue 6 April</span><span class="ev-time" dir="auto">19:30</span></p><h4 class="ev-title" dir="auto">Parochial Church Meeting</h4><p class="ev-where" dir="auto">Church</p><p class="ev-note" dir="auto">All on the electoral roll are welcome and asked to attend.</p></div>
+<div class="u u-ev" data-i="0"><p class="ev-when"><span class="ev-date" dir="auto">Sat 3 April</span><span class="ev-time" dir="auto">15:30</span></p><h4 class="ev-title" dir="auto">Messy Church</h4><p class="ev-where" dir="auto">Parish hall</p></div>
+<div class="u u-end" data-end="1"><p class="end-text" dir="auto">The Lantern is written and folded by volunteers. Send news for the next issue to the parish office by the 20th of the month.</p><p class="end-addr" dir="auto">Parish Office, St Aldric&#39;s Church, Church Lane, Fernhill FH1 2AB. Telephone 07700 900140.</p></div>
+</main>
+<template id="t-mast"><header class="mast">
+<p class="mast-meta" dir="auto"><span class="mast-issue">No. 14</span><span class="mast-date">March 2027</span></p>
+<h1 class="mast-title" dir="auto">The Lantern</h1>
+<p class="mast-tag" dir="auto">News from the Parish of St Aldric, Fernhill</p>
+</header></template>
+<template id="t-run"><div class="run"><span class="run-title" dir="auto">The Lantern</span><span class="run-meta" dir="auto">No. 14 · March 2027</span></div></template>
+<template id="t-foot"><span class="foot-title" dir="auto">The Lantern</span><span class="pn"></span></template>
+<script>(function(){
+function el(c,t){var e=document.createElement(t||'div');e.className=c;return e}
+function build(){if(!attempt(true))attempt(false)}
+function attempt(band){
+  var src=document.getElementById('src'),root=document.getElementById('pages');
+  if(!src||!root)return true;
+  var N=Number(src.getAttribute('data-cols'))||2,theme=src.getAttribute('data-theme');
+  var units=Array.prototype.slice.call(src.children);
+  var endIdx=-1;units.forEach(function(u,i){if(u.getAttribute('data-end')==='1')endIdx=i});
+  if(band&&endIdx<0)band=false;
+  while(root.firstChild)root.removeChild(root.firstChild);
+  function tpl(id){return document.getElementById(id).content.cloneNode(true)}
+  function sheet(first){
+    var s=el('sheet theme-'+theme+' c'+N);s.style.setProperty('--cols',N);
+    var head=el('sheet-head');head.appendChild(tpl(first?'t-mast':'t-run'));
+    var box=el('cols'),list=[];
+    for(var i=0;i<N;i++){var c=el('col');box.appendChild(c);list.push(c)}
+    var foot=el('sheet-foot');foot.appendChild(tpl('t-foot'));
+    s.appendChild(head);s.appendChild(box);s.appendChild(foot);root.appendChild(s);
+    return {el:s,box:box,cols:list,foot:foot,pn:foot.querySelector('.pn')};
+  }
+  var first=sheet(true);
+  var m=el('col measure');m.style.width=first.cols[0].getBoundingClientRect().width+'px';
+  first.el.appendChild(m);
+  var h=units.map(function(u){var c=u.cloneNode(true);m.appendChild(c);return c}).map(function(c){return c.getBoundingClientRect().height});
+  first.el.removeChild(m);
+  var groups=[],cur=[],ch=0;
+  units.forEach(function(u,i){if(band&&i===endIdx)return;cur.push(i);ch+=h[i];if(u.getAttribute('data-keep')!=='1'){groups.push({idx:cur,h:ch});cur=[];ch=0}});
+  if(cur.length)groups.push({idx:cur,h:ch});
+  var pages=[],overflow=false;
+  function newPage(){var sh=pages.length?sheet(false):first;var p={sh:sh,cap:sh.box.getBoundingClientRect().height,cols:[[]]};pages.push(p);return p}
+  var page=newPage(),used=0;
+  groups.forEach(function(g){
+    var col=page.cols[page.cols.length-1];
+    if(used+g.h>page.cap+0.5&&col.length){
+      if(page.cols.length<N)page.cols.push([]);else page=newPage();
+      used=0;col=page.cols[page.cols.length-1];
+    }
+    if(g.h>page.cap+0.5)overflow=true;
+    col.push(g);used+=g.h;
+  });
+  var last=pages[pages.length-1],flat=[],tot=0,mx=0;
+  last.cols.forEach(function(c){c.forEach(function(g){flat.push(g);tot+=g.h;if(g.h>mx)mx=g.h})});
+  function deal(cap){var cols=[[]],u=0;flat.forEach(function(g){if(u+g.h>cap+0.5&&u>0&&cols.length<N){cols.push([]);u=0}cols[cols.length-1].push(g);u+=g.h});return cols}
+  function count(cap){var n=1,u=0;flat.forEach(function(g){if(u+g.h>cap+0.5&&u>0){n++;u=0}u+=g.h});return n}
+  var capL=last.cap;
+  if(band){
+    var be=el('endband');be.appendChild(units[endIdx].cloneNode(true));last.sh.el.insertBefore(be,last.sh.foot);
+    capL=last.cap-be.getBoundingClientRect().height-parseFloat(getComputedStyle(be).marginTop)-1;
+    if(Math.max(mx,tot/N)>capL||count(capL)>N)return false;
+  }
+  if(!overflow){var lo=Math.max(mx,tot/N),hi=capL;for(var k=0;k<24&&hi-lo>0.5;k++){var mid=(lo+hi)/2;if(count(mid)<=N)hi=mid;else lo=mid}last.cols=deal(hi)}
+  var L=root.dataset;
+  pages.forEach(function(p,pi){
+    p.cols.forEach(function(col,ci){col.forEach(function(g){g.idx.forEach(function(i){p.sh.cols[ci].appendChild(units[i].cloneNode(true))})})});
+    p.sh.pn.textContent=L.page+' '+(pi+1)+' '+L.of+' '+pages.length;
+  });
+  pages.forEach(function(p){p.sh.cols.forEach(function(c){var l=c.lastElementChild;if(l&&l.offsetTop+l.offsetHeight-parseFloat(getComputedStyle(l).paddingBottom)>c.clientHeight+1)overflow=true})});
+  var de=document.documentElement;de.classList.add('paged');
+  de.setAttribute('data-pages',String(pages.length));de.setAttribute('data-fit',overflow?'overflow':'ok');
+  return true;
+}
+function go(){try{build()}catch(e){document.documentElement.setAttribute('data-fit','error')}}
+go();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go);addEventListener('load',go);addEventListener('beforeprint',go);
+})();</script>
+</body>
+</html>

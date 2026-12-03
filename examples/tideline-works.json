@@ -1,0 +1,109 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/newsletter-md/main/schema/newsletter-md.schema.json",
+  "lang": "en",
+  "theme": "company",
+  "paper": "a4",
+  "columns": 3,
+  "preheader": "The new dock schedule, a security reminder, and Friday demos in the canteen.",
+  "masthead": {
+    "title": "Tideline Dispatch",
+    "tagline": "What changed at Tideline Works this month, and what comes next.",
+    "issue": "Vol. 9, No. 3",
+    "date": "March 2027"
+  },
+  "callout": {
+    "title": "Action by Friday 12 March",
+    "body": "Update your **security key** before Friday. Without it you cannot sign in to the yard system from Monday.",
+    "button": { "label": "Update your key", "url": "https://example.com/tideline/security-key" }
+  },
+  "sections": [
+    {
+      "title": "Operations",
+      "articles": [
+        {
+          "title": "New dock schedule starts 15 March",
+          "byline": "Operations team",
+          "body": "From **Monday 15 March** the east dock opens at 05:30 instead of 06:00. Early trucks now load before the shift change, which should shorten the queue at the gate.\n\nWhat changes for you:\n\n- Gate staff start at 05:15\n- The first forklift handover moves to 05:25\n- Drivers get a booking window by text message\n\nTalk to your shift lead if the new start time causes a problem. We will review the schedule at the end of April.",
+          "image": {
+            "src": "images/skyline.png",
+            "alt": "An abstract night skyline of dark blue buildings with small lit windows and a pale moon.",
+            "caption": "The harbour at dusk, as seen from the east dock office."
+          },
+          "link": { "label": "Read the full schedule", "url": "https://example.com/tideline/dock-schedule" }
+        },
+        {
+          "title": "Safety walk results",
+          "byline": "Safety committee",
+          "body": "The committee walked all four yards in February. We found three loose handrails, one broken light and a pallet stack that blocked a fire door. All five items are now fixed.\n\nThank you to everyone who reported something on the app. Reports with a photo get fixed faster. Please keep sending them."
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "articles": [
+        {
+          "title": "Welcome to the new starters",
+          "body": "Five people joined us this month: two in the yard, two in customer support and one in finance. If you see someone with a green lanyard, say hello and show them where the good coffee is.\n\nOur buddy scheme needs three more volunteers. It takes about an hour a week for the first month."
+        },
+        {
+          "title": "Ask the CEO: your questions",
+          "byline": "Written by the communications team",
+          "body": "You asked about parking, the canteen menu and when the second yard will open. Short answers:\n\n- **Parking**: the overflow lot behind building C opens on 22 March\n- **Canteen**: a vegetarian main course every day from April\n- **Second yard**: planning is under way; we will share a date when we have one\n\nSend the next questions to [ask@example.com](mailto:ask@example.com) by the 25th."
+        }
+      ]
+    },
+    {
+      "title": "Systems",
+      "articles": [
+        {
+          "title": "Yard system: planned downtime",
+          "byline": "IT service desk",
+          "body": "The yard system will be offline on **Sunday 21 March from 02:00 to 04:00** for an upgrade. Paper manifests are in the gatehouse. Please do not start a new load during this time.\n\nIf something looks wrong afterwards, ring the service desk on 07700 900360."
+        },
+        {
+          "title": "Friday demos in the canteen",
+          "byline": "Product and engineering",
+          "body": "Every second Friday at 12:15 a team shows something it built. Bring a sandwich. Next time: the new driver booking page and a faster way to print labels.",
+          "image": {
+            "src": "images/sea.png",
+            "alt": "An abstract picture of layered blue sea under a pale sky with one white sail.",
+            "caption": "Booking page prototype, drawn as a postcard."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Customers and partners",
+      "articles": [
+        {
+          "title": "Family open day on Saturday 10 April",
+          "byline": "Community team",
+          "body": "For one morning the east dock opens to your families. Guests will see a crane lift, climb into a forklift cab and meet the harbour pilots.\n\nWe need **twelve volunteers** to guide small groups. Each guide gets a high-visibility vest, a map and a free lunch. Sign up on the staff page by Friday 26 March.\n\nGuests must wear closed shoes and keep to the marked paths. Children under 12 need an adult at all times."
+        },
+        {
+          "title": "Supplier meeting moves online",
+          "byline": "Procurement",
+          "body": "The quarterly supplier meeting will run by video this time. The agenda and the call link go out on Monday 8 March.\n\nIf you manage a supplier, please send your three questions to procurement by Friday 12 March. We will answer as many as we can in the hour."
+        },
+        {
+          "title": "Lunch and learn: reading a bill of lading",
+          "byline": "Training team",
+          "body": "A bill of lading is the one paper every load carries, and it is easy to misread. In 45 minutes, a senior clerk walks through a real sample, line by line.\n\nBring questions. Bring a sandwich. No sign-up needed.",
+          "link": { "label": "See the training calendar", "url": "https://example.com/tideline/training" }
+        }
+      ]
+    }
+  ],
+  "events": [
+    { "title": "Dock schedule starts", "date": "15 Mar", "time": "05:30", "place": "East dock" },
+    { "title": "Friday demos", "date": "19 Mar", "time": "12:15", "place": "Canteen", "note": "Driver booking page and label printing." },
+    { "title": "Yard system downtime", "date": "21 Mar", "time": "02:00 to 04:00", "place": "All yards" },
+    { "title": "Overflow parking opens", "date": "22 Mar", "place": "Behind building C" },
+    { "title": "Safety briefing", "date": "30 Mar", "time": "14:00", "place": "Training room", "note": "Required for all yard staff." }
+  ],
+  "footer": {
+    "text": "You get Tideline Dispatch because you work at Tideline Works. It is an internal newsletter. Do not forward it outside the company.",
+    "address": "Tideline Works Ltd, 1 Quay Road, Fernhill FH5 6EF.",
+    "unsubscribe_url": "{{unsubscribe_url}}"
+  }
+}

@@ -1,0 +1,159 @@
+========================================================================
+                           TIDELINE DISPATCH
+    What changed at Tideline Works this month, and what comes next.
+                       Vol. 9, No. 3 · March 2027
+========================================================================
+
+************************************************************************
+ACTION BY FRIDAY 12 MARCH
+Update your security key before Friday. Without it you cannot sign in to
+the yard system from Monday.
+
+Update your key: https://example.com/tideline/security-key
+************************************************************************
+
+OPERATIONS
+----------
+
+New dock schedule starts 15 March
+Operations team
+
+[An abstract night skyline of dark blue buildings with small lit windows
+and a pale moon.] The harbour at dusk, as seen from the east dock
+office.
+
+From Monday 15 March the east dock opens at 05:30 instead of 06:00.
+Early trucks now load before the shift change, which should shorten the
+queue at the gate.
+
+What changes for you:
+
+- Gate staff start at 05:15
+- The first forklift handover moves to 05:25
+- Drivers get a booking window by text message
+
+Talk to your shift lead if the new start time causes a problem. We will
+review the schedule at the end of April.
+
+Read the full schedule: https://example.com/tideline/dock-schedule
+
+Safety walk results
+Safety committee
+
+The committee walked all four yards in February. We found three loose
+handrails, one broken light and a pallet stack that blocked a fire door.
+All five items are now fixed.
+
+Thank you to everyone who reported something on the app. Reports with a
+photo get fixed faster. Please keep sending them.
+
+PEOPLE
+--------
+
+Welcome to the new starters
+
+Five people joined us this month: two in the yard, two in customer
+support and one in finance. If you see someone with a green lanyard, say
+hello and show them where the good coffee is.
+
+Our buddy scheme needs three more volunteers. It takes about an hour a
+week for the first month.
+
+Ask the CEO: your questions
+Written by the communications team
+
+You asked about parking, the canteen menu and when the second yard will
+open. Short answers:
+
+- Parking: the overflow lot behind building C opens on 22 March
+- Canteen: a vegetarian main course every day from April
+- Second yard: planning is under way; we will share a date when we have
+  one
+
+Send the next questions to ask@example.com by the 25th.
+
+SYSTEMS
+--------
+
+Yard system: planned downtime
+IT service desk
+
+The yard system will be offline on Sunday 21 March from 02:00 to 04:00
+for an upgrade. Paper manifests are in the gatehouse. Please do not
+start a new load during this time.
+
+If something looks wrong afterwards, ring the service desk on 07700
+900360.
+
+Friday demos in the canteen
+Product and engineering
+
+[An abstract picture of layered blue sea under a pale sky with one white
+sail.] Booking page prototype, drawn as a postcard.
+
+Every second Friday at 12:15 a team shows something it built. Bring a
+sandwich. Next time: the new driver booking page and a faster way to
+print labels.
+
+CUSTOMERS AND PARTNERS
+----------------------
+
+Family open day on Saturday 10 April
+Community team
+
+For one morning the east dock opens to your families. Guests will see a
+crane lift, climb into a forklift cab and meet the harbour pilots.
+
+We need twelve volunteers to guide small groups. Each guide gets a
+high-visibility vest, a map and a free lunch. Sign up on the staff page
+by Friday 26 March.
+
+Guests must wear closed shoes and keep to the marked paths. Children
+under 12 need an adult at all times.
+
+Supplier meeting moves online
+Procurement
+
+The quarterly supplier meeting will run by video this time. The agenda
+and the call link go out on Monday 8 March.
+
+If you manage a supplier, please send your three questions to
+procurement by Friday 12 March. We will answer as many as we can in the
+hour.
+
+Lunch and learn: reading a bill of lading
+Training team
+
+A bill of lading is the one paper every load carries, and it is easy to
+misread. In 45 minutes, a senior clerk walks through a real sample, line
+by line.
+
+Bring questions. Bring a sandwich. No sign-up needed.
+
+See the training calendar: https://example.com/tideline/training
+
+WHAT'S ON
+---------
+
+* 15 Mar, 05:30: Dock schedule starts
+  East dock
+
+* 19 Mar, 12:15: Friday demos
+  Canteen
+  Driver booking page and label printing.
+
+* 21 Mar, 02:00 to 04:00: Yard system downtime
+  All yards
+
+* 22 Mar: Overflow parking opens
+  Behind building C
+
+* 30 Mar, 14:00: Safety briefing
+  Training room
+  Required for all yard staff.
+
+------------------------------------------------------------------------
+You get Tideline Dispatch because you work at Tideline Works. It is an
+internal newsletter. Do not forward it outside the company.
+Tideline Works Ltd, 1 Quay Road, Fernhill FH5 6EF.
+Unsubscribe: {{unsubscribe_url}}

@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newsletter · Give your agent this month's news, get a newsletter to print and an email that renders everywhere.</title>
+<meta name="description" content="Give your agent this month's news, get a newsletter to print and an email that renders everywhere. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/newsletter-md/">
+<meta name="theme-color" content="#f1f2ef">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Newsletter">
+<meta property="og:description" content="Give your agent this month's news, get a newsletter to print and an email that renders everywhere.">
+<meta property="og:url" content="https://isatimur.github.io/newsletter-md/">
+<meta property="og:image" content="https://isatimur.github.io/newsletter-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Newsletter: a printed parish newsletter and its email version, side by side.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500;1,9..144,600&amp;family=Hanken+Grotesk:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="newsletter-md home">newsletter-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/newsletter-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Open-source agent skill</p>
+        <h1>Give your agent this month's <em>news.</em></h1>
+        <p class="lede">You get a newsletter to print and an email that renders everywhere. One small JSON file in. Three files out: print, email and plain text.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="#examples">Open the examples</a>
+        </div>
+        <p class="cmd">npx github:isatimur/newsletter-md render news.json --format all --out-dir out</p>
+      </div>
+      <div class="proof">
+        <figure class="p-print">
+          <img src="shots/parish.jpg" width="1191" height="1684" alt="Page one of a printed parish newsletter called The Lantern: a wine-red masthead, a boxed notice and two columns of justified text with a green hills picture.">
+          <figcaption>Print · A4 · 2 columns</figcaption>
+        </figure>
+        <figure class="p-mail">
+          <img src="shots/email-school.jpg" width="990" height="2250" alt="The email version of a school newsletter: a blue masthead, coloured section pills, a tile picture and a round button.">
+          <figcaption>Email · 600 px</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="outputs" aria-labelledby="outputs-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">One source, three outputs</p>
+        <h2 id="outputs-title">The same news, ready for paper and for inboxes.</h2>
+      </div>
+      <div class="three">
+        <div>
+          <p class="tag">Print</p>
+          <h3>A newsletter with real pages</h3>
+          <p>A4 or US Letter, in two or three columns. The engine measures every heading and paragraph, fills the columns, and numbers each page.</p>
+          <ul><li>Headings stay with their text</li><li>The last page ends level</li><li>Right-to-left pages for Arabic and Hebrew</li></ul>
+        </div>
+        <div>
+          <p class="tag">Email</p>
+          <h3>HTML that survives the inbox</h3>
+          <p>Tables, inline styles and web-safe fonts, 600 px wide. No script, no external CSS. Tests check every tag and attribute.</p>
+          <ul><li>Bulletproof buttons</li><li>Dark-mode friendly colours</li><li>Images with required alt text</li></ul>
+        </div>
+        <div>
+          <p class="tag">Plain text</p>
+          <h3>The text part, done for you</h3>
+          <p>The same sections and events, wrapped at 72 characters, with every link written out. Send it as the text alternative.</p>
+          <ul><li>No markup, no surprises</li><li>The unsubscribe link at the foot</li><li>Works with any mail tool</li></ul>
+        </div>
+      </div>
+      <p class="never">The engine writes files. It never sends email.</p>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title">Three steps. You do the first.</h2>
+      </div>
+      <ol class="steps">
+        <li><b>Tell your agent the news.</b><p>Paste your notes, dates and pictures. The agent asks for what is missing. It never invents a date or a name.</p></li>
+        <li><b>Pick a theme from a preview.</b><p>The agent shows your issue in three themes side by side. You choose by eye.</p></li>
+        <li><b>Take the files.</b><p>The agent validates the JSON, renders print, email and text, and tells you where they are.</p></li>
+      </ol>
+      <p class="say">Make the March newsletter for St Aldric's parish. The jumble sale is on the 20th. Use the parish look.</p>
+    </div>
+  </section>
+
+  <section id="themes" class="night" aria-labelledby="themes-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Five themes</p>
+        <h2 id="themes-title">Each theme has its own type, layout and voice.</h2>
+        <p>Every picture below is real output from the engine. Open a page to read it full size.</p>
+      </div>
+      <p class="sub" style="margin-top:0">Print, page one</p>
+      <div class="themes">
+        <figure><a href="examples/st-aldric-parish-parish.html"><img src="shots/parish.jpg" width="1191" height="1684" loading="lazy" alt="Parish bulletin theme: centred small-caps masthead between double rules, justified Caslon text with drop caps, wine red."></a>
+          <figcaption><b>Parish bulletin</b>Rules, small caps and Caslon. Wine red.</figcaption></figure>
+        <figure><a href="examples/meadowbank-school-school.html"><img src="shots/school.jpg" width="1191" height="1684" loading="lazy" alt="School playful theme: a huge blue rounded title with a yellow shadow, colour pill headings and a rounded tile picture."></a>
+          <figcaption><b>School playful</b>Round letters, bright pills, tilted badges.</figcaption></figure>
+        <figure><a href="examples/tideline-works-company.html"><img src="shots/company.jpg" width="1191" height="1684" loading="lazy" alt="Company internal theme: a navy masthead band, numbered section headings, three columns and an events list with mono dates."></a>
+          <figcaption><b>Company internal</b>Navy band, mono labels, numbered sections.</figcaption></figure>
+        <figure><a href="examples/fonte-nova-bairro-neighbourhood.html"><img src="shots/neighbourhood.jpg" width="1191" height="1684" loading="lazy" alt="Neighbourhood association theme in Portuguese: a green masthead block, a marigold notice with a flat shadow and slab-serif headings."></a>
+          <figcaption><b>Neighbourhood association</b>A notice board in green and marigold.</figcaption></figure>
+        <figure><a href="examples/dhifaf-magazine-literary.html"><img src="shots/literary.jpg" width="1191" height="1684" loading="lazy" alt="Literary magazine theme in Arabic, set right to left: a large masthead, roman-numeral sections and a pull quote."></a>
+          <figcaption><b>Literary magazine</b>A big masthead and quiet text. Here in Arabic.</figcaption></figure>
+      </div>
+      <p class="sub">The same five, as email</p>
+      <div class="mails">
+        <figure><img src="shots/email-parish.jpg" width="990" height="2250" loading="lazy" alt="The parish email: centred title, boxed notice and serif text on a white column."><p>parish</p></figure>
+        <figure><img src="shots/email-school.jpg" width="990" height="2250" loading="lazy" alt="The school email: blue masthead block and coloured section pills."><p>school</p></figure>
+        <figure><img src="shots/email-company.jpg" width="990" height="2250" loading="lazy" alt="The company email: navy band masthead and numbered section headings."><p>company</p></figure>
+        <figure><img src="shots/email-neighbourhood.jpg" width="990" height="2250" loading="lazy" alt="The neighbourhood email in Portuguese: green masthead and a marigold notice."><p>neighbourhood</p></figure>
+        <figure><img src="shots/email-literary.jpg" width="990" height="2250" loading="lazy" alt="The literary email in Arabic: a large title and roman-numeral sections, right to left."><p>literary</p></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Examples</p>
+        <h2 id="examples-title">Five invented newsletters. Open them.</h2>
+        <p>Every person and place is made up. Each links to the print file, the email and the plain text, all produced by the engine.</p>
+      </div>
+      <ul class="ex">
+        <li><b>The Lantern</b><span>Parish bulletin, English. Lent services and a jumble sale.</span><nav aria-label="The Lantern files"><a href="examples/st-aldric-parish-parish.html">print</a><a href="examples/st-aldric-parish.email.html">email</a><a href="examples/st-aldric-parish.txt">text</a></nav></li>
+        <li><b>Meadowbank Messenger</b><span>School newsletter, English. Book week and a boat race.</span><nav aria-label="Meadowbank Messenger files"><a href="examples/meadowbank-school-school.html">print</a><a href="examples/meadowbank-school.email.html">email</a><a href="examples/meadowbank-school.txt">text</a></nav></li>
+        <li><b>Tideline Dispatch</b><span>Company newsletter, English, three columns. A new dock schedule.</span><nav aria-label="Tideline Dispatch files"><a href="examples/tideline-works-company.html">print</a><a href="examples/tideline-works.email.html">email</a><a href="examples/tideline-works.txt">text</a></nav></li>
+        <li><b>A Voz da Fonte Nova</b><span>Neighbourhood association, Portuguese. A river clean-up and a seed swap.</span><nav aria-label="A Voz da Fonte Nova files"><a href="examples/fonte-nova-bairro-neighbourhood.html">print</a><a href="examples/fonte-nova-bairro.email.html">email</a><a href="examples/fonte-nova-bairro.txt">text</a></nav></li>
+        <li><b>ضفاف</b><span>Literary magazine, Arabic, right to left. A story, a poem and a reading night.</span><nav aria-label="Dhifaf files"><a href="examples/dhifaf-magazine-literary.html">print</a><a href="examples/dhifaf-magazine.email.html">email</a><a href="examples/dhifaf-magazine.txt">text</a></nav></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Install</p>
+        <h2 id="install-title">Pick your way in.</h2>
+      </div>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/newsletter-md
+/plugin install newsletter-md@newsletter-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/newsletter-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/newsletter-md render news.json --format all --out-dir out</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. PDF export needs Playwright and is optional.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">newsletter-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/newsletter-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

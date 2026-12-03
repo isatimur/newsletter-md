@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tideline Dispatch · Vol. 9, No. 3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,500;0,700;1,500&amp;family=Work+Sans:ital,wght@0,400;0,600;1,400&amp;family=Noto+Sans+Arabic:wght@400..700&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d8d9dc;padding:28px 12px;font-family:Georgia,serif}
+.pages{display:flex;flex-direction:column;align-items:center;gap:26px}
+.sheet{--fs:9.6pt;--mx:15mm;--mt:14mm;--mb:11mm;--gap:6mm;--ug:.85em;--rule:#999;
+  position:relative;flex:none;width:var(--page-w);height:calc(var(--page-h) - .3mm);overflow:hidden;display:flex;flex-direction:column;
+  padding:var(--mt) var(--mx) var(--mb);background:#fff;color:#111;font-size:var(--fs);line-height:1.42;
+  overflow-wrap:break-word;hyphens:auto;box-shadow:0 1px 3px rgba(0,0,0,.12),0 12px 34px rgba(0,0,0,.16)}
+.sheet.c3{--fs:8.8pt;--gap:5mm}
+.sheet-head{flex:none}
+.cols{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));grid-template-rows:minmax(0,1fr);column-gap:var(--gap);overflow:clip;overflow-clip-margin:3mm}
+.endband{flex:none;margin-top:3mm}
+.endband .u{padding-bottom:0}
+.col{position:relative;min-width:0}
+.col+.col::before{content:"";position:absolute;top:0;bottom:0;inset-inline-start:calc(var(--gap) / -2);border-inline-start:.2mm solid var(--rule);opacity:var(--rule-o,0)}
+.sheet-foot{flex:none;display:flex;justify-content:space-between;align-items:baseline;gap:6mm;font-size:.82em;padding-top:2.4mm}
+.u{display:flow-root;padding-bottom:var(--ug);break-inside:avoid}
+.u p+p,.u p+ul,.u ul+p{margin-top:.5em}
+.u ul,.u ol{padding-inline-start:1.3em}
+.u li+li{margin-top:.2em}
+.u a{color:inherit}
+.u-fig img{display:block;width:100%;height:30mm;object-fit:cover}
+.sheet.c3 .u-fig img{height:26mm}
+.u-fig figcaption{font-size:.82em;line-height:1.3;margin-top:1.2mm}
+.u-sec h2,.u-ah h3,.u-ev-title{overflow-wrap:break-word}
+.measure{position:absolute;left:0;top:0;visibility:hidden;overflow:visible}
+html[dir=rtl] .sheet *{letter-spacing:0!important;font-style:normal!important;font-variant:normal!important;text-transform:none!important}
+html[dir=rtl] .u-b.first p::first-letter{float:none!important;font:inherit!important;padding:0!important;color:inherit!important;line-height:inherit!important}
+.src{width:var(--page-w);margin:0 auto;padding:14mm;background:#fff;font-size:10pt;line-height:1.45}
+html.paged .src{display:none}
+@media print{
+  html,body{width:var(--page-w);background:none}
+  body{padding:0}
+  .pages{display:block}
+  .sheet{box-shadow:none;break-after:page;page-break-after:always}
+  .sheet:last-child{break-after:auto;page-break-after:auto}
+}
+
+.theme-neighbourhood{--fs:9.5pt;--rule:#cdd8d1;--rule-o:1;--ug:1em;color:#1d2822;line-height:1.47;
+  font-family:"Work Sans","Trebuchet MS",Arial,"Noto Sans Arabic","Geeza Pro",sans-serif}
+.theme-neighbourhood.c3{--fs:8.8pt}
+.theme-neighbourhood .mast{display:flex;flex-direction:column;position:relative;margin:calc(var(--mt) * -1) calc(var(--mx) * -1) 8mm;padding:calc(var(--mt) + 1mm) var(--mx) 8mm;background:#1f5f46;color:#fff;border-bottom:2mm solid #f4b41a}
+.theme-neighbourhood .mast-meta{order:1;display:flex;gap:3mm;align-items:center;font-weight:600;font-size:.92em;letter-spacing:.06em;text-transform:uppercase;margin-bottom:3mm}
+.theme-neighbourhood .mast-issue{background:#f4b41a;color:#1d2822;padding:.25em .8em;border-radius:1mm;transform:rotate(-2.5deg);font-family:"Zilla Slab",serif;font-weight:700}
+.theme-neighbourhood .mast-date{color:#cfe3d8}
+.theme-neighbourhood .mast-title{order:2;font-family:"Zilla Slab","Rockwell",Georgia,serif;font-weight:700;font-size:3.9em;line-height:.95;letter-spacing:-.01em}
+.theme-neighbourhood .mast-tag{order:3;margin-top:3mm;color:#f4b41a;font-weight:600;font-size:1.06em}
+.theme-neighbourhood .run{display:flex;justify-content:space-between;font-family:"Zilla Slab",serif;font-weight:700;color:#1f5f46;border-bottom:.9mm solid #f4b41a;padding-bottom:1.4mm;margin-bottom:5mm;font-size:1.05em}
+.theme-neighbourhood .run-meta{font-family:"Work Sans",sans-serif;font-weight:600;font-size:.82em;color:#55655d;text-transform:uppercase;letter-spacing:.06em}
+.theme-neighbourhood .sheet-foot{border-top:.2mm solid #cdd8d1;margin-top:2.4mm;color:#55655d;font-weight:600}
+.theme-neighbourhood .pn{color:#1f5f46}
+.theme-neighbourhood .u-sec{padding-bottom:2.4mm}
+.theme-neighbourhood .u-sec h2{font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:1.5em;line-height:1.05;color:#1f5f46}
+.theme-neighbourhood .u-sec h2 span{display:inline-block;border-bottom:1mm solid #f4b41a;padding-bottom:.08em}
+.theme-neighbourhood .u-ah h3{font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:1.28em;line-height:1.12}
+.theme-neighbourhood .byline{font-size:.85em;font-weight:600;color:#55655d;margin-top:.25em}
+.theme-neighbourhood .u-ah{padding-bottom:.5em}
+.theme-neighbourhood .u-b ul,.theme-neighbourhood .u-b ol{padding-inline-start:0;list-style:none;counter-reset:n}
+.theme-neighbourhood .u-b li{position:relative;padding-inline-start:1.4em}
+.theme-neighbourhood .u-b ul li::before{content:"";position:absolute;inset-inline-start:.1em;top:.42em;width:.62em;height:.62em;background:#f4b41a;border:.25mm solid #1f5f46;border-radius:50%}
+.theme-neighbourhood .u-b ol li{counter-increment:n}
+.theme-neighbourhood .u-b ol li::before{content:counter(n);position:absolute;inset-inline-start:0;top:.05em;width:1.3em;height:1.3em;background:#1f5f46;color:#fff;border-radius:1mm;font:700 .78em/1.3em "Zilla Slab",serif;text-align:center}
+.theme-neighbourhood .u-fig img{height:33mm;border:1.3mm solid #fff;box-shadow:0 .3mm 1.6mm rgba(0,0,0,.42);margin:0 .6mm}
+.theme-neighbourhood .u-fig figcaption{font-style:italic;color:#55655d;padding-top:.8mm}
+.theme-neighbourhood .u-more{font-weight:600}
+.theme-neighbourhood .u-more a{color:#1f5f46;text-decoration:underline;text-decoration-color:#f4b41a;text-decoration-thickness:.7mm;text-underline-offset:.7mm}
+.theme-neighbourhood .url{font-size:.8em;color:#55655d;font-weight:400;margin-inline-start:1.6mm}
+.theme-neighbourhood .u-ev{border-top:.25mm solid #cdd8d1;padding-top:1.8mm}
+.theme-neighbourhood .ev-when{display:flex;align-items:center;gap:2.4mm;margin-bottom:.8mm}
+.theme-neighbourhood .ev-date{background:#1f5f46;color:#fff;font-family:"Zilla Slab",serif;font-weight:700;padding:.15em .6em;border-radius:1mm}
+.theme-neighbourhood .ev-time{font-weight:600;color:#55655d;font-size:.92em}
+.theme-neighbourhood .ev-title{font-family:"Zilla Slab",serif;font-weight:700;font-size:1.12em;line-height:1.15}
+.theme-neighbourhood .ev-where,.theme-neighbourhood .ev-note{color:#55655d;font-size:.93em}
+.theme-neighbourhood .ev-url{font-size:.84em}
+.theme-neighbourhood .u-call .box{background:#f4b41a;color:#1d2822;border:.6mm solid #1d2822;box-shadow:1.5mm 1.5mm 0 #1d2822;padding:4.2mm;margin:0 1.6mm 0 0}
+.theme-neighbourhood .u-call h3{font-family:"Zilla Slab",serif;font-weight:700;font-size:1.35em;line-height:1.08;margin-bottom:.35em}
+.theme-neighbourhood .call-link{margin-top:.6em;font-weight:600}
+.theme-neighbourhood .u-end{border-top:.25mm solid #cdd8d1;padding-top:2.4mm;font-size:.86em;color:#55655d}
+
+</style>
+</head>
+<body>
+<div class="pages" id="pages" data-page="Page" data-of="of"></div>
+<main class="src theme-neighbourhood" id="src" data-cols="3" data-theme="neighbourhood">
+<aside class="u u-call"><div class="box"><h3 dir="auto">Action by Friday 12 March</h3><p dir="auto">Update your <strong>security key</strong> before Friday. Without it you cannot sign in to the yard system from Monday.</p><p class="call-link"><a href="https://example.com/tideline/security-key">Update your key</a> <span class="url">example.com/tideline/security-key</span></p></div></aside>
+<div class="u u-sec" data-keep="1" data-i="0"><h2 dir="auto" data-n="01" data-r="I"><span>Operations</span></h2></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">New dock schedule starts 15 March</h3><p class="byline" dir="auto">Operations team</p></div>
+<figure class="u u-fig" data-keep="1"><img src="data:image/png;base64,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" alt="An abstract night skyline of dark blue buildings with small lit windows and a pale moon."><figcaption dir="auto">The harbour at dusk, as seen from the east dock office.</figcaption></figure>
+<div class="u u-b first"><p dir="auto">From <strong>Monday 15 March</strong> the east dock opens at 05:30 instead of 06:00. Early trucks now load before the shift change, which should shorten the queue at the gate.</p></div>
+<div class="u u-b"><p dir="auto">What changes for you:</p></div>
+<div class="u u-b"><ul><li dir="auto">Gate staff start at 05:15</li><li dir="auto">The first forklift handover moves to 05:25</li><li dir="auto">Drivers get a booking window by text message</li></ul></div>
+<div class="u u-b"><p dir="auto">Talk to your shift lead if the new start time causes a problem. We will review the schedule at the end of April.</p></div>
+<div class="u u-more"><a href="https://example.com/tideline/dock-schedule" dir="auto">Read the full schedule</a> <span class="url">example.com/tideline/dock-schedule</span></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">Safety walk results</h3><p class="byline" dir="auto">Safety committee</p></div>
+<div class="u u-b first"><p dir="auto">The committee walked all four yards in February. We found three loose handrails, one broken light and a pallet stack that blocked a fire door. All five items are now fixed.</p></div>
+<div class="u u-b"><p dir="auto">Thank you to everyone who reported something on the app. Reports with a photo get fixed faster. Please keep sending them.</p></div>
+<div class="u u-sec" data-keep="1" data-i="1"><h2 dir="auto" data-n="02" data-r="II"><span>People</span></h2></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">Welcome to the new starters</h3></div>
+<div class="u u-b first"><p dir="auto">Five people joined us this month: two in the yard, two in customer support and one in finance. If you see someone with a green lanyard, say hello and show them where the good coffee is.</p></div>
+<div class="u u-b"><p dir="auto">Our buddy scheme needs three more volunteers. It takes about an hour a week for the first month.</p></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">Ask the CEO: your questions</h3><p class="byline" dir="auto">Written by the communications team</p></div>
+<div class="u u-b first"><p dir="auto">You asked about parking, the canteen menu and when the second yard will open. Short answers:</p></div>
+<div class="u u-b"><ul><li dir="auto"><strong>Parking</strong>: the overflow lot behind building C opens on 22 March</li><li dir="auto"><strong>Canteen</strong>: a vegetarian main course every day from April</li><li dir="auto"><strong>Second yard</strong>: planning is under way; we will share a date when we have one</li></ul></div>
+<div class="u u-b"><p dir="auto">Send the next questions to <a href="mailto:ask@example.com">ask@example.com</a> by the 25th.</p></div>
+<div class="u u-sec" data-keep="1" data-i="2"><h2 dir="auto" data-n="03" data-r="III"><span>Systems</span></h2></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">Yard system: planned downtime</h3><p class="byline" dir="auto">IT service desk</p></div>
+<div class="u u-b first"><p dir="auto">The yard system will be offline on <strong>Sunday 21 March from 02:00 to 04:00</strong> for an upgrade. Paper manifests are in the gatehouse. Please do not start a new load during this time.</p></div>
+<div class="u u-b"><p dir="auto">If something looks wrong afterwards, ring the service desk on 07700 900360.</p></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">Friday demos in the canteen</h3><p class="byline" dir="auto">Product and engineering</p></div>
+<figure class="u u-fig" data-keep="1"><img src="data:image/png;base64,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" alt="An abstract picture of layered blue sea under a pale sky with one white sail."><figcaption dir="auto">Booking page prototype, drawn as a postcard.</figcaption></figure>
+<div class="u u-b first"><p dir="auto">Every second Friday at 12:15 a team shows something it built. Bring a sandwich. Next time: the new driver booking page and a faster way to print labels.</p></div>
+<div class="u u-sec" data-keep="1" data-i="3"><h2 dir="auto" data-n="04" data-r="IV"><span>Customers and partners</span></h2></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">Family open day on Saturday 10 April</h3><p class="byline" dir="auto">Community team</p></div>
+<div class="u u-b first"><p dir="auto">For one morning the east dock opens to your families. Guests will see a crane lift, climb into a forklift cab and meet the harbour pilots.</p></div>
+<div class="u u-b"><p dir="auto">We need <strong>twelve volunteers</strong> to guide small groups. Each guide gets a high-visibility vest, a map and a free lunch. Sign up on the staff page by Friday 26 March.</p></div>
+<div class="u u-b"><p dir="auto">Guests must wear closed shoes and keep to the marked paths. Children under 12 need an adult at all times.</p></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">Supplier meeting moves online</h3><p class="byline" dir="auto">Procurement</p></div>
+<div class="u u-b first"><p dir="auto">The quarterly supplier meeting will run by video this time. The agenda and the call link go out on Monday 8 March.</p></div>
+<div class="u u-b"><p dir="auto">If you manage a supplier, please send your three questions to procurement by Friday 12 March. We will answer as many as we can in the hour.</p></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">Lunch and learn: reading a bill of lading</h3><p class="byline" dir="auto">Training team</p></div>
+<div class="u u-b first"><p dir="auto">A bill of lading is the one paper every load carries, and it is easy to misread. In 45 minutes, a senior clerk walks through a real sample, line by line.</p></div>
+<div class="u u-b"><p dir="auto">Bring questions. Bring a sandwich. No sign-up needed.</p></div>
+<div class="u u-more"><a href="https://example.com/tideline/training" dir="auto">See the training calendar</a> <span class="url">example.com/tideline/training</span></div>
+<div class="u u-sec u-ev-h" data-keep="1" data-i="0"><h2 dir="auto" data-n="05" data-r="V"><span>What&#39;s on</span></h2></div>
+<div class="u u-ev" data-i="0"><p class="ev-when"><span class="ev-date" dir="auto">15 Mar</span><span class="ev-time" dir="auto">05:30</span></p><h4 class="ev-title" dir="auto">Dock schedule starts</h4><p class="ev-where" dir="auto">East dock</p></div>
+<div class="u u-ev" data-i="1"><p class="ev-when"><span class="ev-date" dir="auto">19 Mar</span><span class="ev-time" dir="auto">12:15</span></p><h4 class="ev-title" dir="auto">Friday demos</h4><p class="ev-where" dir="auto">Canteen</p><p class="ev-note" dir="auto">Driver booking page and label printing.</p></div>
+<div class="u u-ev" data-i="2"><p class="ev-when"><span class="ev-date" dir="auto">21 Mar</span><span class="ev-time" dir="auto">02:00 to 04:00</span></p><h4 class="ev-title" dir="auto">Yard system downtime</h4><p class="ev-where" dir="auto">All yards</p></div>
+<div class="u u-ev" data-i="3"><p class="ev-when"><span class="ev-date" dir="auto">22 Mar</span></p><h4 class="ev-title" dir="auto">Overflow parking opens</h4><p class="ev-where" dir="auto">Behind building C</p></div>
+<div class="u u-ev" data-i="0"><p class="ev-when"><span class="ev-date" dir="auto">30 Mar</span><span class="ev-time" dir="auto">14:00</span></p><h4 class="ev-title" dir="auto">Safety briefing</h4><p class="ev-where" dir="auto">Training room</p><p class="ev-note" dir="auto">Required for all yard staff.</p></div>
+<div class="u u-end" data-end="1"><p class="end-text" dir="auto">You get Tideline Dispatch because you work at Tideline Works. It is an internal newsletter. Do not forward it outside the company.</p><p class="end-addr" dir="auto">Tideline Works Ltd, 1 Quay Road, Fernhill FH5 6EF.</p></div>
+</main>
+<template id="t-mast"><header class="mast">
+<p class="mast-meta" dir="auto"><span class="mast-issue">Vol. 9, No. 3</span><span class="mast-date">March 2027</span></p>
+<h1 class="mast-title" dir="auto">Tideline Dispatch</h1>
+<p class="mast-tag" dir="auto">What changed at Tideline Works this month, and what comes next.</p>
+</header></template>
+<template id="t-run"><div class="run"><span class="run-title" dir="auto">Tideline Dispatch</span><span class="run-meta" dir="auto">Vol. 9, No. 3 · March 2027</span></div></template>
+<template id="t-foot"><span class="foot-title" dir="auto">Tideline Dispatch</span><span class="pn"></span></template>
+<script>(function(){
+function el(c,t){var e=document.createElement(t||'div');e.className=c;return e}
+function build(){if(!attempt(true))attempt(false)}
+function attempt(band){
+  var src=document.getElementById('src'),root=document.getElementById('pages');
+  if(!src||!root)return true;
+  var N=Number(src.getAttribute('data-cols'))||2,theme=src.getAttribute('data-theme');
+  var units=Array.prototype.slice.call(src.children);
+  var endIdx=-1;units.forEach(function(u,i){if(u.getAttribute('data-end')==='1')endIdx=i});
+  if(band&&endIdx<0)band=false;
+  while(root.firstChild)root.removeChild(root.firstChild);
+  function tpl(id){return document.getElementById(id).content.cloneNode(true)}
+  function sheet(first){
+    var s=el('sheet theme-'+theme+' c'+N);s.style.setProperty('--cols',N);
+    var head=el('sheet-head');head.appendChild(tpl(first?'t-mast':'t-run'));
+    var box=el('cols'),list=[];
+    for(var i=0;i<N;i++){var c=el('col');box.appendChild(c);list.push(c)}
+    var foot=el('sheet-foot');foot.appendChild(tpl('t-foot'));
+    s.appendChild(head);s.appendChild(box);s.appendChild(foot);root.appendChild(s);
+    return {el:s,box:box,cols:list,foot:foot,pn:foot.querySelector('.pn')};
+  }
+  var first=sheet(true);
+  var m=el('col measure');m.style.width=first.cols[0].getBoundingClientRect().width+'px';
+  first.el.appendChild(m);
+  var h=units.map(function(u){var c=u.cloneNode(true);m.appendChild(c);return c}).map(function(c){return c.getBoundingClientRect().height});
+  first.el.removeChild(m);
+  var groups=[],cur=[],ch=0;
+  units.forEach(function(u,i){if(band&&i===endIdx)return;cur.push(i);ch+=h[i];if(u.getAttribute('data-keep')!=='1'){groups.push({idx:cur,h:ch});cur=[];ch=0}});
+  if(cur.length)groups.push({idx:cur,h:ch});
+  var pages=[],overflow=false;
+  function newPage(){var sh=pages.length?sheet(false):first;var p={sh:sh,cap:sh.box.getBoundingClientRect().height,cols:[[]]};pages.push(p);return p}
+  var page=newPage(),used=0;
+  groups.forEach(function(g){
+    var col=page.cols[page.cols.length-1];
+    if(used+g.h>page.cap+0.5&&col.length){
+      if(page.cols.length<N)page.cols.push([]);else page=newPage();
+      used=0;col=page.cols[page.cols.length-1];
+    }
+    if(g.h>page.cap+0.5)overflow=true;
+    col.push(g);used+=g.h;
+  });
+  var last=pages[pages.length-1],flat=[],tot=0,mx=0;
+  last.cols.forEach(function(c){c.forEach(function(g){flat.push(g);tot+=g.h;if(g.h>mx)mx=g.h})});
+  function deal(cap){var cols=[[]],u=0;flat.forEach(function(g){if(u+g.h>cap+0.5&&u>0&&cols.length<N){cols.push([]);u=0}cols[cols.length-1].push(g);u+=g.h});return cols}
+  function count(cap){var n=1,u=0;flat.forEach(function(g){if(u+g.h>cap+0.5&&u>0){n++;u=0}u+=g.h});return n}
+  var capL=last.cap;
+  if(band){
+    var be=el('endband');be.appendChild(units[endIdx].cloneNode(true));last.sh.el.insertBefore(be,last.sh.foot);
+    capL=last.cap-be.getBoundingClientRect().height-parseFloat(getComputedStyle(be).marginTop)-1;
+    if(Math.max(mx,tot/N)>capL||count(capL)>N)return false;
+  }
+  if(!overflow){var lo=Math.max(mx,tot/N),hi=capL;for(var k=0;k<24&&hi-lo>0.5;k++){var mid=(lo+hi)/2;if(count(mid)<=N)hi=mid;else lo=mid}last.cols=deal(hi)}
+  var L=root.dataset;
+  pages.forEach(function(p,pi){
+    p.cols.forEach(function(col,ci){col.forEach(function(g){g.idx.forEach(function(i){p.sh.cols[ci].appendChild(units[i].cloneNode(true))})})});
+    p.sh.pn.textContent=L.page+' '+(pi+1)+' '+L.of+' '+pages.length;
+  });
+  pages.forEach(function(p){p.sh.cols.forEach(function(c){var l=c.lastElementChild;if(l&&l.offsetTop+l.offsetHeight-parseFloat(getComputedStyle(l).paddingBottom)>c.clientHeight+1)overflow=true})});
+  var de=document.documentElement;de.classList.add('paged');
+  de.setAttribute('data-pages',String(pages.length));de.setAttribute('data-fit',overflow?'overflow':'ok');
+  return true;
+}
+function go(){try{build()}catch(e){document.documentElement.setAttribute('data-fit','error')}}
+go();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go);addEventListener('load',go);addEventListener('beforeprint',go);
+})();</script>
+</body>
+</html>

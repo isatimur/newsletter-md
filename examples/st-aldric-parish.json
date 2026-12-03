@@ -1,0 +1,88 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/newsletter-md/main/schema/newsletter-md.schema.json",
+  "lang": "en",
+  "theme": "parish",
+  "paper": "a4",
+  "columns": 2,
+  "preheader": "Lent services, the spring jumble sale and a new rota for the church flowers.",
+  "masthead": {
+    "title": "The Lantern",
+    "tagline": "News from the Parish of St Aldric, Fernhill",
+    "issue": "No. 14",
+    "date": "March 2027"
+  },
+  "callout": {
+    "title": "Spring jumble sale",
+    "body": "Saturday 20 March, 10:00 to 13:00, in the parish hall. Bring good clothes, books and toys to the hall porch on Friday evening between 18:00 and 19:30.",
+    "button": { "label": "Offer to help on the day", "url": "https://example.com/aldric/jumble" }
+  },
+  "sections": [
+    {
+      "title": "From the vicarage",
+      "articles": [
+        {
+          "title": "A quiet road to Easter",
+          "byline": "The Revd Helen Marsh, Vicar",
+          "body": "Lent is a good time to slow down. This year we will meet on Wednesday evenings for a short service of **evening prayer** with silence at its heart. There is no sermon and no singing, only the old words and a little time to think.\n\nIf you cannot come on Wednesdays, the church stays open every weekday from 09:00 to 16:00 for quiet prayer. A volunteer will be at the back with a kettle and a listening ear.\n\nThank you to everyone who helped to clear the churchyard in February. The snowdrops by the east wall are the best reward I can think of.",
+          "image": {
+            "src": "images/hills.png",
+            "alt": "An abstract picture of green hills under a low pale sun.",
+            "caption": "The view from the churchyard wall, drawn for this issue."
+          }
+        },
+        {
+          "title": "Services in March",
+          "body": "- **Sundays**: Holy Communion at 08:00, Family Service at 10:30\n- **Wednesdays**: Evening Prayer in Lent at 19:30\n- **Friday 26 March**: Stations of the Cross at 12:00\n- **Palm Sunday, 28 March**: Procession from the green at 10:15",
+          "link": { "label": "See the full Holy Week timetable", "url": "https://example.com/aldric/holy-week" }
+        }
+      ]
+    },
+    {
+      "title": "Around the parish",
+      "articles": [
+        {
+          "title": "New rota for the church flowers",
+          "byline": "Margaret Doyle, Flower Guild",
+          "body": "The Flower Guild needs three more pairs of hands. We arrange the church on Friday mornings, and every arrangement is a small gift to the people who sit down on Sunday.\n\nYou do not need to be an expert. Bring secateurs and an apron. We provide the vases, the foam and the tea.\n\nTo join the rota, write your name in the book at the back of church or send a note to the Guild: [flowers@example.com](mailto:flowers@example.com)."
+        },
+        {
+          "title": "The bell ringers are looking for learners",
+          "byline": "Tobias Wren, Tower Captain",
+          "body": "Ringing is a puzzle you solve with your hands. We practise on Thursday evenings from 19:30 and we will teach you from scratch. Most people ring their first rounds within a month.\n\nYou need to be able to climb a spiral stair and to listen. That is all.",
+          "image": {
+            "src": "images/rows.png",
+            "alt": "An abstract picture of neat rows of green plants in dark soil.",
+            "caption": "The churchyard vegetable plot, ready for planting."
+          }
+        },
+        {
+          "title": "Food bank corner",
+          "body": "The box in the porch is open all week. This month we are short of **tinned fish, rice, tea and tinned tomatoes**. Please do not leave glass jars.\n\nIf you or a neighbour need a parcel, speak to the vicar or ring the parish office. Nobody will ask you why."
+        }
+      ]
+    },
+    {
+      "title": "Our young people",
+      "articles": [
+        {
+          "title": "Messy Church returns",
+          "byline": "Joanna Pike, Children's Worker",
+          "body": "Messy Church is back on the first Saturday of the month at 15:30 in the hall. We make something, sing something and share a simple tea.\n\nThis month the theme is *the garden*. Children should wear clothes that can get muddy. Grown-ups stay and join in; it is more fun that way.\n\nThe Sunday group for ages 7 to 11 now meets in the vestry. They are working on a play for Easter morning and need a donkey. We have the costume. We do not yet have the donkey."
+        }
+      ]
+    }
+  ],
+  "events": [
+    { "title": "Jumble sale", "date": "Sat 20 March", "time": "10:00 to 13:00", "place": "Parish hall", "note": "Tea and cake on sale at the back." },
+    { "title": "Lent lunch", "date": "Fri 26 March", "time": "12:30", "place": "Parish hall", "note": "Soup and bread. Give what you would spend on lunch." },
+    { "title": "Palm Sunday procession", "date": "Sun 28 March", "time": "10:15", "place": "Meet at the village green" },
+    { "title": "Parochial Church Meeting", "date": "Tue 6 April", "time": "19:30", "place": "Church", "note": "All on the electoral roll are welcome and asked to attend." },
+    { "title": "Messy Church", "date": "Sat 3 April", "time": "15:30", "place": "Parish hall" }
+  ],
+  "footer": {
+    "text": "The Lantern is written and folded by volunteers. Send news for the next issue to the parish office by the 20th of the month.",
+    "address": "Parish Office, St Aldric's Church, Church Lane, Fernhill FH1 2AB. Telephone 07700 900140.",
+    "unsubscribe_url": "https://example.com/aldric/unsubscribe",
+    "web_url": "https://example.com/aldric/lantern-14"
+  }
+}

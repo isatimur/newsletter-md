@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Newsletter",
+      "description": "Give your agent this month's news, get a newsletter to print and an email that renders everywhere.",
+      "skills": ["newsletter-md"]
+    }
+  ]
+}

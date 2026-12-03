@@ -1,0 +1,94 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/newsletter-md/main/schema/newsletter-md.schema.json",
+  "lang": "en",
+  "theme": "school",
+  "paper": "a4",
+  "columns": 2,
+  "preheader": "Book week costumes, the science fair, a lost-property mountain and the summer term dates.",
+  "masthead": {
+    "title": "Meadowbank Messenger",
+    "tagline": "Class news, big ideas and muddy boots",
+    "issue": "Issue 3",
+    "date": "Spring 2027"
+  },
+  "sections": [
+    {
+      "title": "This month at school",
+      "articles": [
+        {
+          "title": "Book Week: come as a character!",
+          "byline": "Mrs Okafor, Year 4",
+          "body": "Book Week starts on **Monday 15 March**. On Thursday every child may come to school dressed as a character from a book they love.\n\nPlease keep costumes simple. A cape, a hat or a pair of wings is plenty. Nobody needs to buy anything. The best costumes are often made from what you find at home.\n\nOur reading corners are getting a makeover too. Each class will pick a **book of the week** and read it aloud together. Ask your child what their class chose.",
+          "image": {
+            "src": "images/tiles.png",
+            "alt": "A bright pattern of square tiles in blue, red, yellow, green and orange, each with a coloured circle in the middle.",
+            "caption": "Year 2 painted these tiles for the new library wall."
+          }
+        },
+        {
+          "title": "Science fair: build a boat that floats",
+          "byline": "Mr Lindqvist, Year 6",
+          "body": "Every class will build a boat from recycled materials and test it in our big water tray. Boats must float and carry ten marbles across.\n\nThe rules are short:\n\n- Use only clean, recycled things\n- Work in teams of three\n- Give your boat a name\n\nParents are welcome to watch the races on **Friday 26 March** at 14:00 on the field. If it rains, we move into the hall.",
+          "link": { "label": "Read the full science fair rules", "url": "https://example.com/meadowbank/science-fair" }
+        }
+      ]
+    },
+    {
+      "title": "Good to know",
+      "articles": [
+        {
+          "title": "The lost-property mountain",
+          "body": "There are many jumpers, one violin case and a very lonely left welly in the lost-property box. Please write your child's name in every coat and jumper.\n\nUnclaimed items go to the charity shop at the end of term. You can look through the box any day after school, by the office door."
+        },
+        {
+          "title": "Walk to school week",
+          "byline": "Miss Adeyemi, Reception",
+          "body": "We are asking everyone to walk, scoot or cycle on **Tuesday 23 March**. If you live too far away, park a few minutes from the school and walk the last part together.\n\nThe Walking Bus leaves the library car park at 08:10 and 08:25. Two grown-ups from the school will lead it. Children get a sticker at the gate.",
+          "image": {
+            "src": "images/hills.png",
+            "alt": "An abstract picture of rolling green hills with a pale sun low in the sky.",
+            "caption": "The path across the common, our usual Walking Bus route."
+          }
+        },
+        {
+          "title": "Message from the office",
+          "body": "Please tell us by **9:00** if your child is ill. Ring 07700 900250 or use the school app.\n\nIf you change your phone number or address, tell us the same day. We cannot reach you in an emergency if we have the old one."
+        }
+      ]
+    },
+    {
+      "title": "Round the classrooms",
+      "articles": [
+        {
+          "title": "Reception found a frog",
+          "byline": "Class news, Reception",
+          "body": "A very small frog sat on the sandpit wall on Tuesday. We looked at it for ten whole minutes. Then we wrote down what it did. It blinked, it breathed, and then it hopped away.\n\nWe have promised to build a pond. If you have an old washing-up bowl, please send it in."
+        },
+        {
+          "title": "Year 5 poets",
+          "byline": "Class news, Year 5",
+          "body": "Year 5 wrote poems about the weather. One of them begins, *\"The wind has lost its keys again.\"* We think it is wonderful.\n\nThe best poems will be on the hall wall until the end of term."
+        }
+      ]
+    }
+  ],
+  "events": [
+    { "title": "Book Week costume day", "date": "Thu 18 March", "time": "All day", "place": "In class" },
+    { "title": "Walk to school", "date": "Tue 23 March", "time": "08:10", "place": "Library car park" },
+    { "title": "Boat races", "date": "Fri 26 March", "time": "14:00", "place": "School field", "note": "Hall if it rains." },
+    { "title": "Last day of term", "date": "Fri 2 April", "time": "13:30", "note": "School finishes early." },
+    { "title": "Summer term begins", "date": "Mon 19 April", "time": "08:50" }
+  ],
+  "callout": {
+    "title": "Spring cake sale",
+    "body": "The Friends of Meadowbank sell cakes on the last Friday of term. Bring **a cake or a coin**. All the money buys books for the library.",
+    "button": { "label": "Sign up to bake", "url": "https://example.com/meadowbank/cakes" },
+    "placement": "end"
+  },
+  "footer": {
+    "text": "Meadowbank Messenger comes home with every child and by email. Send class news to the office by the first of the month.",
+    "address": "Meadowbank Primary School, School Road, Fernhill FH3 4CD.",
+    "unsubscribe_url": "https://example.com/meadowbank/unsubscribe",
+    "web_url": "https://example.com/meadowbank/messenger-3"
+  }
+}

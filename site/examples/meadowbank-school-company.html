@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meadowbank Messenger · Issue 3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&amp;family=IBM+Plex+Sans+Condensed:wght@600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Noto+Sans+Arabic:wght@400..700&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d8d9dc;padding:28px 12px;font-family:Georgia,serif}
+.pages{display:flex;flex-direction:column;align-items:center;gap:26px}
+.sheet{--fs:9.6pt;--mx:15mm;--mt:14mm;--mb:11mm;--gap:6mm;--ug:.85em;--rule:#999;
+  position:relative;flex:none;width:var(--page-w);height:calc(var(--page-h) - .3mm);overflow:hidden;display:flex;flex-direction:column;
+  padding:var(--mt) var(--mx) var(--mb);background:#fff;color:#111;font-size:var(--fs);line-height:1.42;
+  overflow-wrap:break-word;hyphens:auto;box-shadow:0 1px 3px rgba(0,0,0,.12),0 12px 34px rgba(0,0,0,.16)}
+.sheet.c3{--fs:8.8pt;--gap:5mm}
+.sheet-head{flex:none}
+.cols{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));grid-template-rows:minmax(0,1fr);column-gap:var(--gap);overflow:clip;overflow-clip-margin:3mm}
+.endband{flex:none;margin-top:3mm}
+.endband .u{padding-bottom:0}
+.col{position:relative;min-width:0}
+.col+.col::before{content:"";position:absolute;top:0;bottom:0;inset-inline-start:calc(var(--gap) / -2);border-inline-start:.2mm solid var(--rule);opacity:var(--rule-o,0)}
+.sheet-foot{flex:none;display:flex;justify-content:space-between;align-items:baseline;gap:6mm;font-size:.82em;padding-top:2.4mm}
+.u{display:flow-root;padding-bottom:var(--ug);break-inside:avoid}
+.u p+p,.u p+ul,.u ul+p{margin-top:.5em}
+.u ul,.u ol{padding-inline-start:1.3em}
+.u li+li{margin-top:.2em}
+.u a{color:inherit}
+.u-fig img{display:block;width:100%;height:30mm;object-fit:cover}
+.sheet.c3 .u-fig img{height:26mm}
+.u-fig figcaption{font-size:.82em;line-height:1.3;margin-top:1.2mm}
+.u-sec h2,.u-ah h3,.u-ev-title{overflow-wrap:break-word}
+.measure{position:absolute;left:0;top:0;visibility:hidden;overflow:visible}
+html[dir=rtl] .sheet *{letter-spacing:0!important;font-style:normal!important;font-variant:normal!important;text-transform:none!important}
+html[dir=rtl] .u-b.first p::first-letter{float:none!important;font:inherit!important;padding:0!important;color:inherit!important;line-height:inherit!important}
+.src{width:var(--page-w);margin:0 auto;padding:14mm;background:#fff;font-size:10pt;line-height:1.45}
+html.paged .src{display:none}
+@media print{
+  html,body{width:var(--page-w);background:none}
+  body{padding:0}
+  .pages{display:block}
+  .sheet{box-shadow:none;break-after:page;page-break-after:always}
+  .sheet:last-child{break-after:auto;page-break-after:auto}
+}
+
+.theme-company{--fs:9.4pt;--rule:#cfd9df;--rule-o:1;--ug:.95em;color:#18262f;line-height:1.46;
+  font-family:"IBM Plex Sans","Helvetica Neue",Arial,"Noto Sans Arabic","Geeza Pro",sans-serif}
+.theme-company.c3{--fs:8.7pt}
+.theme-company .mast{display:flex;flex-direction:column;position:relative;margin:calc(var(--mt) * -1) calc(var(--mx) * -1) 7mm;padding:var(--mt) var(--mx) 8.5mm;background:#0b2538;color:#fff}
+.theme-company .mast::after{content:"";position:absolute;inset-inline:0;bottom:0;height:1.8mm;background:#14b8a3}
+.theme-company .mast-meta{order:1;display:flex;gap:4mm;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.84em;letter-spacing:.1em;text-transform:uppercase;color:#14b8a3;margin-bottom:3.4mm}
+.theme-company .mast-date{color:#b8c9d4}
+.theme-company .mast-title{order:2;font-family:"IBM Plex Sans Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:3.5em;line-height:.95;text-transform:uppercase;letter-spacing:.01em}
+.theme-company .mast-tag{order:3;margin-top:3mm;color:#c3d3dd;font-size:1.05em;max-width:135mm}
+.theme-company .run{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.82em;letter-spacing:.1em;text-transform:uppercase;color:#586a77;border-bottom:.5mm solid #0b2538;padding-bottom:1.6mm;margin-bottom:5mm}
+.theme-company .run-title{color:#0b2538;font-weight:500}
+.theme-company .sheet-foot{border-top:.2mm solid #cfd9df;margin-top:2.4mm;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.78em;letter-spacing:.06em;text-transform:uppercase;color:#586a77}
+.theme-company .u-sec h2{display:flex;align-items:baseline;gap:2.6mm;border-top:.7mm solid #0b2538;padding-top:2mm;font-family:"IBM Plex Sans Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:1.2em;letter-spacing:.07em;text-transform:uppercase;color:#0b2538;line-height:1.1}
+.theme-company .u-sec h2::before{content:attr(data-n);font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:500;font-size:.72em;letter-spacing:.04em;color:#0b7a6c}
+.theme-company .u-sec{padding-bottom:2.4mm}
+.theme-company .u-ah h3{font-weight:600;font-size:1.16em;line-height:1.2;color:#0b2538}
+.theme-company .byline{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.76em;letter-spacing:.06em;text-transform:uppercase;color:#586a77;margin-top:.4em}
+.theme-company .u-ah{padding-bottom:.55em}
+.theme-company .u-b ul,.theme-company .u-b ol{padding-inline-start:0;list-style:none;counter-reset:n}
+.theme-company .u-b li{position:relative;padding-inline-start:1.3em}
+.theme-company .u-b ul li::before{content:"";position:absolute;inset-inline-start:.1em;top:.5em;width:.45em;height:.45em;background:#14b8a3}
+.theme-company .u-b ol li{counter-increment:n}
+.theme-company .u-b ol li::before{content:counter(n,decimal-leading-zero);position:absolute;inset-inline-start:0;top:.1em;font:500 .76em "IBM Plex Mono",ui-monospace,monospace;color:#0b7a6c}
+.theme-company .u-b ol li{padding-inline-start:1.9em}
+.theme-company .u-fig img{height:31mm}
+.theme-company .u-fig figcaption{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.72em;letter-spacing:.03em;color:#586a77;border-inline-start:.7mm solid #14b8a3;padding-inline-start:2mm}
+.theme-company .u-more{font-weight:600;font-size:.95em}
+.theme-company .u-more a{color:#0b7a6c;text-decoration:none}
+.theme-company .u-more a::after{content:" →"}
+.theme-company .url{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.76em;color:#586a77;font-weight:400;margin-inline-start:1.6mm}
+.theme-company .u-ev{display:grid;grid-template-columns:19mm minmax(0,1fr);column-gap:3.4mm;border-top:.2mm solid #cfd9df;padding-top:1.8mm}
+.theme-company .u-ev>*{grid-column:2}
+.theme-company .u-ev>.ev-when{grid-column:1;grid-row:1 / span 5;display:flex;flex-direction:column;min-width:15mm}
+.theme-company .ev-date{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:500;color:#0b7a6c;font-size:.86em;text-transform:uppercase;letter-spacing:.04em}
+.theme-company .ev-time{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.76em;color:#586a77}
+.theme-company .ev-title{font-weight:600;font-size:1em;color:#0b2538}
+.theme-company .ev-where,.theme-company .ev-note{color:#586a77;font-size:.93em}
+.theme-company .ev-url{font-size:.82em;font-family:"IBM Plex Mono",ui-monospace,monospace}
+.theme-company .u-call .box{background:#e8f4f1;border-inline-start:1.4mm solid #14b8a3;padding:4mm 4.2mm}
+.theme-company .u-call h3{font-family:"IBM Plex Sans Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:1.2em;text-transform:uppercase;letter-spacing:.05em;color:#0b2538;margin-bottom:.35em}
+.theme-company .call-link{margin-top:.6em;font-weight:600}
+.theme-company .call-link a{color:#0b7a6c}
+.theme-company .u-end{border-top:.2mm solid #cfd9df;padding-top:2.4mm;font-size:.84em;color:#586a77}
+
+</style>
+</head>
+<body>
+<div class="pages" id="pages" data-page="Page" data-of="of"></div>
+<main class="src theme-company" id="src" data-cols="2" data-theme="company">
+<div class="u u-sec" data-keep="1" data-i="0"><h2 dir="auto" data-n="01" data-r="I"><span>This month at school</span></h2></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">Book Week: come as a character!</h3><p class="byline" dir="auto">Mrs Okafor, Year 4</p></div>
+<figure class="u u-fig" data-keep="1"><img src="data:image/png;base64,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" alt="A bright pattern of square tiles in blue, red, yellow, green and orange, each with a coloured circle in the middle."><figcaption dir="auto">Year 2 painted these tiles for the new library wall.</figcaption></figure>
+<div class="u u-b first"><p dir="auto">Book Week starts on <strong>Monday 15 March</strong>. On Thursday every child may come to school dressed as a character from a book they love.</p></div>
+<div class="u u-b"><p dir="auto">Please keep costumes simple. A cape, a hat or a pair of wings is plenty. Nobody needs to buy anything. The best costumes are often made from what you find at home.</p></div>
+<div class="u u-b"><p dir="auto">Our reading corners are getting a makeover too. Each class will pick a <strong>book of the week</strong> and read it aloud together. Ask your child what their class chose.</p></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">Science fair: build a boat that floats</h3><p class="byline" dir="auto">Mr Lindqvist, Year 6</p></div>
+<div class="u u-b first"><p dir="auto">Every class will build a boat from recycled materials and test it in our big water tray. Boats must float and carry ten marbles across.</p></div>
+<div class="u u-b"><p dir="auto">The rules are short:</p></div>
+<div class="u u-b"><ul><li dir="auto">Use only clean, recycled things</li><li dir="auto">Work in teams of three</li><li dir="auto">Give your boat a name</li></ul></div>
+<div class="u u-b"><p dir="auto">Parents are welcome to watch the races on <strong>Friday 26 March</strong> at 14:00 on the field. If it rains, we move into the hall.</p></div>
+<div class="u u-more"><a href="https://example.com/meadowbank/science-fair" dir="auto">Read the full science fair rules</a> <span class="url">example.com/meadowbank/science-fair</span></div>
+<div class="u u-sec" data-keep="1" data-i="1"><h2 dir="auto" data-n="02" data-r="II"><span>Good to know</span></h2></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">The lost-property mountain</h3></div>
+<div class="u u-b first"><p dir="auto">There are many jumpers, one violin case and a very lonely left welly in the lost-property box. Please write your child&#39;s name in every coat and jumper.</p></div>
+<div class="u u-b"><p dir="auto">Unclaimed items go to the charity shop at the end of term. You can look through the box any day after school, by the office door.</p></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">Walk to school week</h3><p class="byline" dir="auto">Miss Adeyemi, Reception</p></div>
+<figure class="u u-fig" data-keep="1"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAAFoCAIAAADxRFtOAAALHUlEQVR42u3dPY5dRRSF0ZoRQ8FDQGIWJGSkDghICAiQTEBAAhiDgTa0jH/UsiwhxDAYAQQkCGzc773adatOLWkNwNy+Z99PNoZ29+vfAQCimkcAAAgOAEBwAAAIDgBAcAAAggMAQHAAAIIDAEBwAACCAwAQHAAAggMAEBwAgOAAAOgRHB/e/w0AIEpwAACCAwAQHAAAggMAEBwAgOAAABAcAIDgAAAQHACA4AAABAcAgOAAAAQHACA4AAC6BMdHD34FAIgSHACA4AAABAcAgOAAAAQHACA4AAAEBwAgOAAABAcAIDgAAMEBACA4AADBAQAIDgCALsHx8bcvAQCiBAcAIDgAAMEBACA4AADBAQAIDgAAwQEACA4AAMEBAAgOAEBwAAAIDgBAcAAAggMAoEtwfPLwBQBAlOAAAAQHACA4AAAEBwAgOAAAwQEAIDgAAMEBACA4AADBAQAIDgAAwQEACA4AQHAAAHQJjk+/vwEAiBIcAIDgAAAEBwCA4AAABAcAIDgAAAQHACA4AAAEBwAgOAAAwQEAIDgAAMEBAAgOAIAuwfHZj88BAKIEBwAgOAAAwQEAIDgAAMEBAAgOAADBAQAIDgAAwQEACA4AQHAAAAgOAEBwAACCAwCgS3B8fvUUACBKcAAAggMAEBwAAIIDABAcAIDgAAAQHACA4AAAEBwAgOAAAAQHAOX8+ccjDwHBAUCHpLiEB4jgACASGeIDwQHA6M5QHpwcHF88egxAMcM64788fF5JcABIDdmB4ABgqdSQHQgOAKkhOxAcANRKDdmB4ABQG5oDwQFAodSQHQgOALWhORAcANSqDc0hOACQGrIDwQGgNjQHggMAtaE5EBwAakNzIDgA2LI2NIfgAEBtaA56BMeXP18DMJsNa+NvfvRVCQ4AwSE4EBwAakNzIDgAUBuaA8EBoDY0B4IDAMEhOAQHAGpDcyA4ANSG5kBwACA4BAeCA0BtaA4EB4DgEBzeEMEBgNrQHAgOAMEhOBAcAGpDT2gOwQGA4BAcdAmOb65/AuAQMuIkXpilCQ4AwSE4EBwAggPBITgAUBuaA8EBIDgEB4IDQHAgOAQHAGpDcyA4AASH4EBwACA4BAeCA0BwCA4EB4DaQHMIDgAEh+BAcAAIDsGB4AAQHAgOwQGA4BAcdAmOh4+vABhJMVzIK7QiwQEgOAQHggNAcCA4BAcAgkNwIDgABIfgQHAAqA00h+AAmMH79957I82hNhAcAH2q4jyCQ3AgOACFMZrgEBwIDkBk1I8PxSA4BAdA/cg4vDwUg+AQHAB7dcYh8aEYBIfgANi3M4Zlh2IQHIIDYPfOGFAeikFwCA4AnREvD8UgOHYMjqtffgA4w1ap8U+XPzrFcCHXtyLBAeiMA7JDNKgNwQEgNeLloRsEh+AAkBrx7NANgkNwAOiMeHboBsEhOACkxojskA5qQ3AAUoN4dqgHwSE4AKlBPDvUg+AQHIDUYER2CAi1ITgAqUE8OzSE4BAcgM4gnh0aQnAIDkBqMCI7ZITaEByA1CDeHEpCcAgOQGowIjvEhNoQHIDUYARJITjqB8f1k++AenzCZUcZzrkGwQFSA9khOBAcgNSQHWoDwQFIDTSH4EBwgNRAdqgNBAcgNZAdakNwADoD2SE4EBwgNZAdagPBAUgNNIfaQHCA1EB2qA0EB+gM2Cs7nL/gAKQGskNtIDhAZyA71AaCA9AZyA61ITgAqYHsUBvEguPJswfAML6CyI5/MQubEBygM5AdagPBASIDKmaHiRAcgM5AdqgNBAeIDFi5PIqd/9sfvHM2wQEoDGSH1IhExrbxITi49Cs74KoVBhTIDp2xeXwIDvVwsNnO0ocH5SE1juqM2uUhOITFepHxOq/87RbfDzgwO6SG7BAc8qJIZPxPfAAHlofOUB6CQ2FU7gzZAYeXh9SQHYJDZOzSGcoDxpeHPz2RHYJDZGydGrIDovHh757IDsEhMnSG7IBB1MY8syY4KPvXMgvcJ7Bhf9RIjVtu2hTBcfP8PjNYcVPKnyjQxWx7Wyw1ztu08Y9dcIiMTVNDdkDtENlkvnptmuDQGVJDcwDma/SsRYJjwt/s0hluVXYAFmySTesZHHP+GZvOcKiaA7Bgs81ah+CQHTrDocoOUBtmLRQfbYl/o1hnuFLNARixyWftnOCQHdt2hiuVHWDHzFoiPtpyf39aZDhRzQGYsrVm7VbBoTzKd4b7lB1gysxaWrv8N0l0hvt0nIA1M2udg2O38nCcaA4waJbtyOAonB0uE9kBBs2szRUcZcrDZaI5wKZZtgWCY9H4cJZoDjBrDBi3ln4hXt58NRU3ieYAs8b4cWsjXxGF4SZdJmDZ9hy3dux7oy0cpLMEjNsO49a8vk4RzQEmjvS+CQ53iOYAE0d84gSHI0R2gKEjvm+CwwWiOcDWEZ84weH20Bxg7oivnOBweGgOMHrEV05wuDc0B1g/4kMnOJwZsgNsIPGha9u+oE4LzQFqg2Fb17yI0c+Glw/NAdbS3E0dHH5gaA6QGpRZvOa1A9kBZp/04jVvG2gOMP6kNa8aaA7wCaBacHjioDlQGwgObxhoDvAhYMHg8IhBdoAzp3m9QHOA2mDJ4PBYQXOAzwHB4PBAQXaALwLB4PAoQXOALwLB4PAQQXOALwLB4PD4QHaALwLB4PDgQHOALwLB4PDIQHaALwLZ4PC8QHP4fPqJ+BwQDA5PCmSHL6WflM8BweDwjEBz+Dr62Tk9gsHh6YDs8F3c/Ofo1ogHh0cDvlUiY9sfq/tiRHB4KOD7tG5kvPXunZP4EVt+DggOjwNkx3KdcWphLB0fvX7oToYjg8OzANmx0G9mdOyM1csDlgkOTwFkh85QHpANDo8AZMcS//rn4NSQHSA4gGrZMWdnyA4QHMDy5fHGX/M8qSE7QHAAK5XHLX+Rc6aG7ADBAUxaHqf+quZPDdkBgqPzhHk50B8j/wMPa6WGrQDBkVou7wpyJPS36NdNDfsA2wWHcQHHKztAcNTcKW8PSA2zAGWDw8SA1JAdIDj2nScvE0gNgwCvO/xmm6wMuGiDAOnDbybJyoC7tgaQvv1mjwwNOG1TAOnbb5bI1oAbNwWQvv1mgAwNuHRTAOnzb0bH1oCrNwWQPv/W6xiMiKHB1mAKsAAnBAe2BtSGHYC+CyA4bA1IDVMA8QUQHLYGpIYdgPgICA5bA1LDDkB8BwSHuQGpYQQgvgOCw9yA1LADEJ8CwWFrQGrYAYivgeAwN6Az7ADEN0Fw2BqQGnYA4psgOGwN6Aw7APFlEBy2Bmvi3EwBxPdBcNgajAh2AOIrIThsDeYDUwDxuRAchoaJvtzaAlNA1YkTHIYGH2+sAcTnTnAYGkQGpgDiuyc4DA0iA2uA9bsjOLAyOgMMAstvoOCwMm4MrAFmUHBgZXQGGATWH0PBYWJcF9gEjKHgwL5IDTALnW7ZGB5IcNgXpwWWYevjNYmCA2cjNWCLcfCsdni8gsOsuCswEe605qhO9SQFh02RGmAonGe1aZ3w6QkOUyI1AP/jwCIbO/MTExxOQmoA+IMqwYHm0BmA1V1/DwWHA5AaACvN76LPQXB46aUGwLyDXOYfWXB4y6UGAIKDjbPDjwlAcCA7dAYAgoMFs8PPAkBwIDt0BgCCgwXLw9MGEBzIDpEBgOBgnfjwDAEEh6dA5wTxfAAQHACA4AAABAcAgOAAAAQHACA4AAAEBwAgOAAABAcAIDgAAMEBACA4AADBAQAIDgAAwQEACA4AAMEBAAgOAEBwAAAIDgBAcAAAggMAQHAAAIIDAEBwAADH+Aszxli28MHVTwAAAABJRU5ErkJggg==" alt="An abstract picture of rolling green hills with a pale sun low in the sky."><figcaption dir="auto">The path across the common, our usual Walking Bus route.</figcaption></figure>
+<div class="u u-b first"><p dir="auto">We are asking everyone to walk, scoot or cycle on <strong>Tuesday 23 March</strong>. If you live too far away, park a few minutes from the school and walk the last part together.</p></div>
+<div class="u u-b"><p dir="auto">The Walking Bus leaves the library car park at 08:10 and 08:25. Two grown-ups from the school will lead it. Children get a sticker at the gate.</p></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">Message from the office</h3></div>
+<div class="u u-b first"><p dir="auto">Please tell us by <strong>9:00</strong> if your child is ill. Ring 07700 900250 or use the school app.</p></div>
+<div class="u u-b"><p dir="auto">If you change your phone number or address, tell us the same day. We cannot reach you in an emergency if we have the old one.</p></div>
+<div class="u u-sec" data-keep="1" data-i="2"><h2 dir="auto" data-n="03" data-r="III"><span>Round the classrooms</span></h2></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">Reception found a frog</h3><p class="byline" dir="auto">Class news, Reception</p></div>
+<div class="u u-b first"><p dir="auto">A very small frog sat on the sandpit wall on Tuesday. We looked at it for ten whole minutes. Then we wrote down what it did. It blinked, it breathed, and then it hopped away.</p></div>
+<div class="u u-b"><p dir="auto">We have promised to build a pond. If you have an old washing-up bowl, please send it in.</p></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">Year 5 poets</h3><p class="byline" dir="auto">Class news, Year 5</p></div>
+<div class="u u-b first"><p dir="auto">Year 5 wrote poems about the weather. One of them begins, <em>&quot;The wind has lost its keys again.&quot;</em> We think it is wonderful.</p></div>
+<div class="u u-b"><p dir="auto">The best poems will be on the hall wall until the end of term.</p></div>
+<div class="u u-sec u-ev-h" data-keep="1" data-i="3"><h2 dir="auto" data-n="04" data-r="IV"><span>What&#39;s on</span></h2></div>
+<div class="u u-ev" data-i="0"><p class="ev-when"><span class="ev-date" dir="auto">Thu 18 March</span><span class="ev-time" dir="auto">All day</span></p><h4 class="ev-title" dir="auto">Book Week costume day</h4><p class="ev-where" dir="auto">In class</p></div>
+<div class="u u-ev" data-i="1"><p class="ev-when"><span class="ev-date" dir="auto">Tue 23 March</span><span class="ev-time" dir="auto">08:10</span></p><h4 class="ev-title" dir="auto">Walk to school</h4><p class="ev-where" dir="auto">Library car park</p></div>
+<div class="u u-ev" data-i="2"><p class="ev-when"><span class="ev-date" dir="auto">Fri 26 March</span><span class="ev-time" dir="auto">14:00</span></p><h4 class="ev-title" dir="auto">Boat races</h4><p class="ev-where" dir="auto">School field</p><p class="ev-note" dir="auto">Hall if it rains.</p></div>
+<div class="u u-ev" data-i="3"><p class="ev-when"><span class="ev-date" dir="auto">Fri 2 April</span><span class="ev-time" dir="auto">13:30</span></p><h4 class="ev-title" dir="auto">Last day of term</h4><p class="ev-note" dir="auto">School finishes early.</p></div>
+<div class="u u-ev" data-i="0"><p class="ev-when"><span class="ev-date" dir="auto">Mon 19 April</span><span class="ev-time" dir="auto">08:50</span></p><h4 class="ev-title" dir="auto">Summer term begins</h4></div>
+<aside class="u u-call"><div class="box"><h3 dir="auto">Spring cake sale</h3><p dir="auto">The Friends of Meadowbank sell cakes on the last Friday of term. Bring <strong>a cake or a coin</strong>. All the money buys books for the library.</p><p class="call-link"><a href="https://example.com/meadowbank/cakes">Sign up to bake</a> <span class="url">example.com/meadowbank/cakes</span></p></div></aside>
+<div class="u u-end" data-end="1"><p class="end-text" dir="auto">Meadowbank Messenger comes home with every child and by email. Send class news to the office by the first of the month.</p><p class="end-addr" dir="auto">Meadowbank Primary School, School Road, Fernhill FH3 4CD.</p></div>
+</main>
+<template id="t-mast"><header class="mast">
+<p class="mast-meta" dir="auto"><span class="mast-issue">Issue 3</span><span class="mast-date">Spring 2027</span></p>
+<h1 class="mast-title" dir="auto">Meadowbank Messenger</h1>
+<p class="mast-tag" dir="auto">Class news, big ideas and muddy boots</p>
+</header></template>
+<template id="t-run"><div class="run"><span class="run-title" dir="auto">Meadowbank Messenger</span><span class="run-meta" dir="auto">Issue 3 · Spring 2027</span></div></template>
+<template id="t-foot"><span class="foot-title" dir="auto">Meadowbank Messenger</span><span class="pn"></span></template>
+<script>(function(){
+function el(c,t){var e=document.createElement(t||'div');e.className=c;return e}
+function build(){if(!attempt(true))attempt(false)}
+function attempt(band){
+  var src=document.getElementById('src'),root=document.getElementById('pages');
+  if(!src||!root)return true;
+  var N=Number(src.getAttribute('data-cols'))||2,theme=src.getAttribute('data-theme');
+  var units=Array.prototype.slice.call(src.children);
+  var endIdx=-1;units.forEach(function(u,i){if(u.getAttribute('data-end')==='1')endIdx=i});
+  if(band&&endIdx<0)band=false;
+  while(root.firstChild)root.removeChild(root.firstChild);
+  function tpl(id){return document.getElementById(id).content.cloneNode(true)}
+  function sheet(first){
+    var s=el('sheet theme-'+theme+' c'+N);s.style.setProperty('--cols',N);
+    var head=el('sheet-head');head.appendChild(tpl(first?'t-mast':'t-run'));
+    var box=el('cols'),list=[];
+    for(var i=0;i<N;i++){var c=el('col');box.appendChild(c);list.push(c)}
+    var foot=el('sheet-foot');foot.appendChild(tpl('t-foot'));
+    s.appendChild(head);s.appendChild(box);s.appendChild(foot);root.appendChild(s);
+    return {el:s,box:box,cols:list,foot:foot,pn:foot.querySelector('.pn')};
+  }
+  var first=sheet(true);
+  var m=el('col measure');m.style.width=first.cols[0].getBoundingClientRect().width+'px';
+  first.el.appendChild(m);
+  var h=units.map(function(u){var c=u.cloneNode(true);m.appendChild(c);return c}).map(function(c){return c.getBoundingClientRect().height});
+  first.el.removeChild(m);
+  var groups=[],cur=[],ch=0;
+  units.forEach(function(u,i){if(band&&i===endIdx)return;cur.push(i);ch+=h[i];if(u.getAttribute('data-keep')!=='1'){groups.push({idx:cur,h:ch});cur=[];ch=0}});
+  if(cur.length)groups.push({idx:cur,h:ch});
+  var pages=[],overflow=false;
+  function newPage(){var sh=pages.length?sheet(false):first;var p={sh:sh,cap:sh.box.getBoundingClientRect().height,cols:[[]]};pages.push(p);return p}
+  var page=newPage(),used=0;
+  groups.forEach(function(g){
+    var col=page.cols[page.cols.length-1];
+    if(used+g.h>page.cap+0.5&&col.length){
+      if(page.cols.length<N)page.cols.push([]);else page=newPage();
+      used=0;col=page.cols[page.cols.length-1];
+    }
+    if(g.h>page.cap+0.5)overflow=true;
+    col.push(g);used+=g.h;
+  });
+  var last=pages[pages.length-1],flat=[],tot=0,mx=0;
+  last.cols.forEach(function(c){c.forEach(function(g){flat.push(g);tot+=g.h;if(g.h>mx)mx=g.h})});
+  function deal(cap){var cols=[[]],u=0;flat.forEach(function(g){if(u+g.h>cap+0.5&&u>0&&cols.length<N){cols.push([]);u=0}cols[cols.length-1].push(g);u+=g.h});return cols}
+  function count(cap){var n=1,u=0;flat.forEach(function(g){if(u+g.h>cap+0.5&&u>0){n++;u=0}u+=g.h});return n}
+  var capL=last.cap;
+  if(band){
+    var be=el('endband');be.appendChild(units[endIdx].cloneNode(true));last.sh.el.insertBefore(be,last.sh.foot);
+    capL=last.cap-be.getBoundingClientRect().height-parseFloat(getComputedStyle(be).marginTop)-1;
+    if(Math.max(mx,tot/N)>capL||count(capL)>N)return false;
+  }
+  if(!overflow){var lo=Math.max(mx,tot/N),hi=capL;for(var k=0;k<24&&hi-lo>0.5;k++){var mid=(lo+hi)/2;if(count(mid)<=N)hi=mid;else lo=mid}last.cols=deal(hi)}
+  var L=root.dataset;
+  pages.forEach(function(p,pi){
+    p.cols.forEach(function(col,ci){col.forEach(function(g){g.idx.forEach(function(i){p.sh.cols[ci].appendChild(units[i].cloneNode(true))})})});
+    p.sh.pn.textContent=L.page+' '+(pi+1)+' '+L.of+' '+pages.length;
+  });
+  pages.forEach(function(p){p.sh.cols.forEach(function(c){var l=c.lastElementChild;if(l&&l.offsetTop+l.offsetHeight-parseFloat(getComputedStyle(l).paddingBottom)>c.clientHeight+1)overflow=true})});
+  var de=document.documentElement;de.classList.add('paged');
+  de.setAttribute('data-pages',String(pages.length));de.setAttribute('data-fit',overflow?'overflow':'ok');
+  return true;
+}
+function go(){try{build()}catch(e){document.documentElement.setAttribute('data-fit','error')}}
+go();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go);addEventListener('load',go);addEventListener('beforeprint',go);
+})();</script>
+</body>
+</html>

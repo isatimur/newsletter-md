@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ضفاف · العدد السابع</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@500;600;700&amp;family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Noto+Naskh+Arabic:wght@400..700&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d8d9dc;padding:28px 12px;font-family:Georgia,serif}
+.pages{display:flex;flex-direction:column;align-items:center;gap:26px}
+.sheet{--fs:9.6pt;--mx:15mm;--mt:14mm;--mb:11mm;--gap:6mm;--ug:.85em;--rule:#999;
+  position:relative;flex:none;width:var(--page-w);height:calc(var(--page-h) - .3mm);overflow:hidden;display:flex;flex-direction:column;
+  padding:var(--mt) var(--mx) var(--mb);background:#fff;color:#111;font-size:var(--fs);line-height:1.42;
+  overflow-wrap:break-word;hyphens:auto;box-shadow:0 1px 3px rgba(0,0,0,.12),0 12px 34px rgba(0,0,0,.16)}
+.sheet.c3{--fs:8.8pt;--gap:5mm}
+.sheet-head{flex:none}
+.cols{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));grid-template-rows:minmax(0,1fr);column-gap:var(--gap);overflow:clip;overflow-clip-margin:3mm}
+.endband{flex:none;margin-top:3mm}
+.endband .u{padding-bottom:0}
+.col{position:relative;min-width:0}
+.col+.col::before{content:"";position:absolute;top:0;bottom:0;inset-inline-start:calc(var(--gap) / -2);border-inline-start:.2mm solid var(--rule);opacity:var(--rule-o,0)}
+.sheet-foot{flex:none;display:flex;justify-content:space-between;align-items:baseline;gap:6mm;font-size:.82em;padding-top:2.4mm}
+.u{display:flow-root;padding-bottom:var(--ug);break-inside:avoid}
+.u p+p,.u p+ul,.u ul+p{margin-top:.5em}
+.u ul,.u ol{padding-inline-start:1.3em}
+.u li+li{margin-top:.2em}
+.u a{color:inherit}
+.u-fig img{display:block;width:100%;height:30mm;object-fit:cover}
+.sheet.c3 .u-fig img{height:26mm}
+.u-fig figcaption{font-size:.82em;line-height:1.3;margin-top:1.2mm}
+.u-sec h2,.u-ah h3,.u-ev-title{overflow-wrap:break-word}
+.measure{position:absolute;left:0;top:0;visibility:hidden;overflow:visible}
+html[dir=rtl] .sheet *{letter-spacing:0!important;font-style:normal!important;font-variant:normal!important;text-transform:none!important}
+html[dir=rtl] .u-b.first p::first-letter{float:none!important;font:inherit!important;padding:0!important;color:inherit!important;line-height:inherit!important}
+.src{width:var(--page-w);margin:0 auto;padding:14mm;background:#fff;font-size:10pt;line-height:1.45}
+html.paged .src{display:none}
+@media print{
+  html,body{width:var(--page-w);background:none}
+  body{padding:0}
+  .pages{display:block}
+  .sheet{box-shadow:none;break-after:page;page-break-after:always}
+  .sheet:last-child{break-after:auto;page-break-after:auto}
+}
+
+.theme-parish{--fs:9.7pt;--rule:#6b1a2e;--rule-o:.3;--ug:.95em;color:#221d1a;line-height:1.47;
+  font-family:"Libre Caslon Text","Iowan Old Style",Baskerville,Georgia,"Noto Naskh Arabic","Geeza Pro",serif}
+.theme-parish.c3{--fs:8.9pt}
+.theme-parish .mast{display:flex;flex-direction:column;align-items:center;text-align:center;border-top:.7mm solid #6b1a2e;padding-top:5mm;margin-bottom:6mm;padding-bottom:4.5mm;border-bottom:1.1mm double #6b1a2e}
+.theme-parish .mast-title{order:1;font-family:"Cormorant SC","Libre Caslon Text",serif;font-weight:600;font-size:3.7em;line-height:1;letter-spacing:.03em;color:#6b1a2e;margin-bottom:2.4mm}
+.theme-parish .mast-tag{order:2;font-style:italic;font-size:1.08em;color:#4a443f}
+.theme-parish .mast-meta{order:3;margin-top:3.6mm;display:flex;justify-content:center;font-family:"Cormorant SC",serif;font-weight:600;letter-spacing:.16em;font-size:1.08em;color:#6b1a2e;padding:1.4mm 7mm;border-top:.2mm solid #6b1a2e;border-bottom:.2mm solid #6b1a2e}
+.theme-parish .mast-issue:not(:last-child)::after{content:"✠";margin-inline:3.5mm;font-size:.8em}
+.theme-parish .run{display:flex;justify-content:space-between;font-family:"Cormorant SC",serif;font-weight:600;letter-spacing:.1em;color:#6b1a2e;border-bottom:.2mm solid #6b1a2e;padding-bottom:1.4mm;margin-bottom:5mm;font-size:1.08em}
+.theme-parish .sheet-foot,.theme-parish.sheet-foot{border-top:.2mm solid #6b1a2e;margin-top:2.4mm;font-family:"Cormorant SC",serif;font-weight:600;letter-spacing:.1em;color:#6b1a2e;font-size:.95em}
+.theme-parish .u-sec h2{display:flex;align-items:center;gap:3mm;justify-content:center;font-family:"Cormorant SC",serif;font-weight:700;font-size:1.32em;letter-spacing:.14em;color:#6b1a2e;line-height:1.1}
+.theme-parish .u-sec h2::before,.theme-parish .u-sec h2::after{content:"";flex:1;border-top:.2mm solid #6b1a2e}
+.theme-parish .u-sec{padding-bottom:1.6mm}
+.theme-parish .u-ah h3{font-weight:700;font-size:1.2em;line-height:1.2}
+.theme-parish .byline{font-style:italic;font-size:.92em;color:#6b1a2e;margin-top:.2em}
+.theme-parish .u-ah{padding-bottom:.55em}
+.theme-parish .u-b p{text-align:justify}
+.theme-parish .u-b:not(.first) p{text-indent:1.15em}
+.theme-parish .u-b.first p::first-letter{font-family:"Cormorant SC",serif;font-weight:700;font-size:3em;float:left;line-height:.8;padding:.06em .08em 0 0;color:#6b1a2e}
+.theme-parish .u-b ul,.theme-parish .u-b ol{padding-inline-start:0;list-style:none;counter-reset:n}
+.theme-parish .u-b li{position:relative;padding-inline-start:1.2em}
+.theme-parish .u-b ul li::before{content:"–";position:absolute;inset-inline-start:.2em;color:#6b1a2e;font-weight:700}
+.theme-parish .u-b ol li{counter-increment:n}
+.theme-parish .u-b ol li::before{content:counter(n) ".";position:absolute;inset-inline-start:0;color:#6b1a2e;font-weight:700}
+.theme-parish .u-fig img{height:32mm;border:.2mm solid #6b1a2e;padding:.9mm;background:#fff}
+.theme-parish .u-fig figcaption{text-align:center;font-style:italic;color:#6a625c}
+.theme-parish .u-more{text-align:right;font-family:"Cormorant SC",serif;font-weight:700;letter-spacing:.08em;color:#6b1a2e;font-size:1.05em}
+.theme-parish .u-more a{text-decoration:none;border-bottom:.2mm solid #6b1a2e}
+.theme-parish .url{font-family:"Libre Caslon Text",serif;font-style:normal;font-weight:400;letter-spacing:0;font-size:.82em;color:#6a625c;margin-inline-start:1.4mm}
+.theme-parish .u-ev{border-top:.2mm dotted #6b1a2e;padding-top:1.7mm}
+.theme-parish .ev-date{font-family:"Cormorant SC",serif;font-weight:700;color:#6b1a2e;letter-spacing:.07em;font-size:1.12em}
+.theme-parish .ev-time{margin-inline-start:2.4mm;font-style:italic}
+.theme-parish .ev-title{font-size:1em;font-weight:700;margin-top:.1em}
+.theme-parish .ev-where,.theme-parish .ev-note{font-style:italic;color:#6a625c;font-size:.94em}
+.theme-parish .ev-url{font-size:.86em;color:#6a625c}
+.theme-parish .u-call .box{border:.25mm solid #6b1a2e;outline:.25mm solid #6b1a2e;outline-offset:-1.5mm;padding:4.6mm 4mm;text-align:center;background:#f9f3f4}
+.theme-parish .u-call h3{font-family:"Cormorant SC",serif;font-weight:700;letter-spacing:.1em;font-size:1.3em;color:#6b1a2e;margin-bottom:.35em}
+.theme-parish .u-call p{font-style:italic}
+.theme-parish .call-link{margin-top:.7em;font-style:normal!important;font-family:"Cormorant SC",serif;font-weight:700;letter-spacing:.08em;color:#6b1a2e}
+.theme-parish .u-end{border-top:.2mm solid #6b1a2e;padding-top:2.4mm;text-align:center;font-style:italic;font-size:.88em;color:#6a625c}
+
+</style>
+</head>
+<body>
+<div class="pages" id="pages" data-page="صفحة" data-of="من"></div>
+<main class="src theme-parish" id="src" data-cols="2" data-theme="parish">
+<aside class="u u-call"><div class="box"><h3 dir="auto">من دفتر المحرّرة</h3><p dir="auto">«الكتابة طريقة أخرى لنقول إننا كنا هنا، وإن الأيام لم تمرّ بنا دون أن تترك أثرًا.»</p></div></aside>
+<div class="u u-sec" data-keep="1" data-i="0"><h2 dir="auto" data-n="01" data-r="I"><span>افتتاحية</span></h2></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">كلمات تشبه الماء</h3><p class="byline" dir="auto">بقلم هيئة التحرير</p></div>
+<figure class="u u-fig" data-keep="1"><img src="data:image/png;base64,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" alt="رسم تجريدي لكثبان رملية بألوان الغروب تحت سماء زرقاء داكنة وقرص شمس شاحب."><figcaption dir="auto">كثبان عند الغروب، رسم لهذا العدد.</figcaption></figure>
+<div class="u u-b first"><p dir="auto">يصل هذا العدد مع أول أسابيع الربيع، وفيه نصوص كتبها قرّاء النشرة وأصدقاؤها. بعضها قصير كنَفَس، وبعضها طويل كطريق إلى البيت.</p></div>
+<div class="u u-b"><p dir="auto">نحن نؤمن بأن <strong>القراءة</strong> عادة صغيرة تغيّر اليوم كله. لذلك جمعنا في هذا العدد ما يستحق أن يُقرأ بصوت عالٍ: قصة، وقصيدة، وحكاية عن مكتبة قديمة في آخر الشارع.</p></div>
+<div class="u u-b"><p dir="auto">شكرًا لكل من أرسل نصًا. ما لم نستطع نشره هذه المرة سنحتفظ به للعدد القادم، وسنكتب لكل واحد منكم ردًا شخصيًا.</p></div>
+<div class="u u-sec" data-keep="1" data-i="1"><h2 dir="auto" data-n="02" data-r="II"><span>نصوص هذا الشهر</span></h2></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">الرجل الذي كان يعدّ الغيوم</h3><p class="byline" dir="auto">قصة قصيرة، لينا الحداد</p></div>
+<div class="u u-b first"><p dir="auto">كان سليم يجلس كل صباح على سطح البيت، ويعدّ الغيوم بقلم رصاص في دفتر صغير. لم يسأله أحد لماذا. ظنّ الجيران أنه يبحث عن شيء فقده.</p></div>
+<div class="u u-b"><p dir="auto">في صباح من أيام آذار لم تكن في السماء غيمة واحدة. جلس سليم ساعة كاملة ينظر إلى الأزرق الفارغ، ثم كتب في دفتره رقمًا واحدًا: صفر. ابتسم، وأغلق الدفتر، ونزل ليشرب القهوة.</p></div>
+<div class="u u-b"><p dir="auto">في المساء أمطرت. وقف على الشرفة وهو يضحك، لأنه فهم أخيرًا أن الغيوم لا تُعدّ، بل تُنتظر.</p></div>
+<div class="u u-more"><a href="https://example.com/dhifaf/saleem" dir="auto">اقرأ القصة كاملة</a> <span class="url">example.com/dhifaf/saleem</span></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">مطر</h3><p class="byline" dir="auto">قصيدة، يوسف المنصوري</p></div>
+<div class="u u-b first"><p dir="auto">يا مطرُ، مرَّ على النافذةِ بهدوءٍ</p></div>
+<div class="u u-b"><p dir="auto">فالبيتُ نائمٌ، والطفلةُ تحلمُ بأرجوحةٍ</p></div>
+<div class="u u-b"><p dir="auto">يا مطرُ، علّمني أن أنزلَ دون ضجيجٍ</p></div>
+<div class="u u-b"><p dir="auto">وأن أصلَ إلى الأرضِ كما تصلُ الرسائلُ الطيّبةُ</p></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">مكتبة آخر الشارع</h3><p class="byline" dir="auto">حكاية، مريم السعدي</p></div>
+<figure class="u u-fig" data-keep="1"><img src="data:image/png;base64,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" alt="رسم تجريدي لبحر أزرق متدرج تحت سماء فاتحة، وشراع أبيض صغير."><figcaption dir="auto">شراع واحد، بحر كبير.</figcaption></figure>
+<div class="u u-b first"><p dir="auto">في آخر شارعنا مكتبة صغيرة لا يزورها إلا القليلون. صاحبها رجل هادئ يعرف أماكن الكتب بالقراءة لا بالفهرس. يقول إن كل كتاب ينتظر قارئه، وإن عليه فقط أن يتذكر أين وضعه.</p></div>
+<div class="u u-b"><p dir="auto">سألته مرة عن أحب كتبه إليه. أخرج من الرف الأخير كتابًا بلا غلاف، وقال: «هذا الذي لم يشتره أحد، ولهذا أحبه».</p></div>
+<div class="u u-sec" data-keep="1" data-i="2"><h2 dir="auto" data-n="03" data-r="III"><span>للقارئ</span></h2></div>
+<div class="u u-ah" data-keep="1"><h3 dir="auto">ثلاثة كتب لليالي الربيع</h3></div>
+<div class="u u-b first"><p dir="auto">اخترنا لكم هذا الشهر ثلاثة عناوين قصيرة، يمكن قراءة كل واحد منها في جلسة واحدة:</p></div>
+<div class="u u-b"><ul><li dir="auto">ديوان شعر صغير يُقرأ على مهل</li><li dir="auto">مجموعة قصصية عن المدن القديمة</li><li dir="auto">رواية قصيرة عن صداقة بين جارين</li></ul></div>
+<div class="u u-b"><p dir="auto">تجدونها على الرف الأول في مكتبة الحي، قرب النافذة.</p></div>
+<div class="u u-sec u-ev-h" data-keep="1" data-i="3"><h2 dir="auto" data-n="04" data-r="IV"><span>المواعيد</span></h2></div>
+<div class="u u-ev" data-i="0"><p class="ev-when"><span class="ev-date" dir="auto">الخميس ١١ مارس</span><span class="ev-time" dir="auto">١٩:٠٠</span></p><h4 class="ev-title" dir="auto">أمسية قراءة بصوت عالٍ</h4><p class="ev-where" dir="auto">مكتبة الحي</p><p class="ev-note" dir="auto">يمكنكم أن تحضروا نصًا قصيرًا من كتابتكم.</p></div>
+<div class="u u-ev" data-i="1"><p class="ev-when"><span class="ev-date" dir="auto">السبت ٢٧ مارس</span><span class="ev-time" dir="auto">١١:٠٠</span></p><h4 class="ev-title" dir="auto">ورشة كتابة للمبتدئين</h4><p class="ev-where" dir="auto">قاعة القراءة</p><p class="ev-note" dir="auto">المقاعد محدودة.</p></div>
+<div class="u u-ev" data-i="2"><p class="ev-when"><span class="ev-date" dir="auto">الأحد ٤ أبريل</span><span class="ev-time" dir="auto">١٨:٣٠</span></p><h4 class="ev-title" dir="auto">لقاء مع الشاعر يوسف المنصوري</h4><p class="ev-where" dir="auto">المقهى الأدبي</p></div>
+<div class="u u-end" data-end="1"><p class="end-text" dir="auto">ضفاف نشرة صغيرة يكتبها متطوعون. أرسلوا نصوصكم قبل العشرين من كل شهر.</p><p class="end-addr" dir="auto">مكتبة الحي، شارع النخيل ٥، فيرنهيل.</p></div>
+</main>
+<template id="t-mast"><header class="mast">
+<p class="mast-meta" dir="auto"><span class="mast-issue">العدد السابع</span><span class="mast-date">مارس ٢٠٢٧</span></p>
+<h1 class="mast-title" dir="auto">ضفاف</h1>
+<p class="mast-tag" dir="auto">نشرة شهرية للقراءة والكتابة والحكايات</p>
+</header></template>
+<template id="t-run"><div class="run"><span class="run-title" dir="auto">ضفاف</span><span class="run-meta" dir="auto">العدد السابع · مارس ٢٠٢٧</span></div></template>
+<template id="t-foot"><span class="foot-title" dir="auto">ضفاف</span><span class="pn"></span></template>
+<script>(function(){
+function el(c,t){var e=document.createElement(t||'div');e.className=c;return e}
+function build(){if(!attempt(true))attempt(false)}
+function attempt(band){
+  var src=document.getElementById('src'),root=document.getElementById('pages');
+  if(!src||!root)return true;
+  var N=Number(src.getAttribute('data-cols'))||2,theme=src.getAttribute('data-theme');
+  var units=Array.prototype.slice.call(src.children);
+  var endIdx=-1;units.forEach(function(u,i){if(u.getAttribute('data-end')==='1')endIdx=i});
+  if(band&&endIdx<0)band=false;
+  while(root.firstChild)root.removeChild(root.firstChild);
+  function tpl(id){return document.getElementById(id).content.cloneNode(true)}
+  function sheet(first){
+    var s=el('sheet theme-'+theme+' c'+N);s.style.setProperty('--cols',N);
+    var head=el('sheet-head');head.appendChild(tpl(first?'t-mast':'t-run'));
+    var box=el('cols'),list=[];
+    for(var i=0;i<N;i++){var c=el('col');box.appendChild(c);list.push(c)}
+    var foot=el('sheet-foot');foot.appendChild(tpl('t-foot'));
+    s.appendChild(head);s.appendChild(box);s.appendChild(foot);root.appendChild(s);
+    return {el:s,box:box,cols:list,foot:foot,pn:foot.querySelector('.pn')};
+  }
+  var first=sheet(true);
+  var m=el('col measure');m.style.width=first.cols[0].getBoundingClientRect().width+'px';
+  first.el.appendChild(m);
+  var h=units.map(function(u){var c=u.cloneNode(true);m.appendChild(c);return c}).map(function(c){return c.getBoundingClientRect().height});
+  first.el.removeChild(m);
+  var groups=[],cur=[],ch=0;
+  units.forEach(function(u,i){if(band&&i===endIdx)return;cur.push(i);ch+=h[i];if(u.getAttribute('data-keep')!=='1'){groups.push({idx:cur,h:ch});cur=[];ch=0}});
+  if(cur.length)groups.push({idx:cur,h:ch});
+  var pages=[],overflow=false;
+  function newPage(){var sh=pages.length?sheet(false):first;var p={sh:sh,cap:sh.box.getBoundingClientRect().height,cols:[[]]};pages.push(p);return p}
+  var page=newPage(),used=0;
+  groups.forEach(function(g){
+    var col=page.cols[page.cols.length-1];
+    if(used+g.h>page.cap+0.5&&col.length){
+      if(page.cols.length<N)page.cols.push([]);else page=newPage();
+      used=0;col=page.cols[page.cols.length-1];
+    }
+    if(g.h>page.cap+0.5)overflow=true;
+    col.push(g);used+=g.h;
+  });
+  var last=pages[pages.length-1],flat=[],tot=0,mx=0;
+  last.cols.forEach(function(c){c.forEach(function(g){flat.push(g);tot+=g.h;if(g.h>mx)mx=g.h})});
+  function deal(cap){var cols=[[]],u=0;flat.forEach(function(g){if(u+g.h>cap+0.5&&u>0&&cols.length<N){cols.push([]);u=0}cols[cols.length-1].push(g);u+=g.h});return cols}
+  function count(cap){var n=1,u=0;flat.forEach(function(g){if(u+g.h>cap+0.5&&u>0){n++;u=0}u+=g.h});return n}
+  var capL=last.cap;
+  if(band){
+    var be=el('endband');be.appendChild(units[endIdx].cloneNode(true));last.sh.el.insertBefore(be,last.sh.foot);
+    capL=last.cap-be.getBoundingClientRect().height-parseFloat(getComputedStyle(be).marginTop)-1;
+    if(Math.max(mx,tot/N)>capL||count(capL)>N)return false;
+  }
+  if(!overflow){var lo=Math.max(mx,tot/N),hi=capL;for(var k=0;k<24&&hi-lo>0.5;k++){var mid=(lo+hi)/2;if(count(mid)<=N)hi=mid;else lo=mid}last.cols=deal(hi)}
+  var L=root.dataset;
+  pages.forEach(function(p,pi){
+    p.cols.forEach(function(col,ci){col.forEach(function(g){g.idx.forEach(function(i){p.sh.cols[ci].appendChild(units[i].cloneNode(true))})})});
+    p.sh.pn.textContent=L.page+' '+(pi+1)+' '+L.of+' '+pages.length;
+  });
+  pages.forEach(function(p){p.sh.cols.forEach(function(c){var l=c.lastElementChild;if(l&&l.offsetTop+l.offsetHeight-parseFloat(getComputedStyle(l).paddingBottom)>c.clientHeight+1)overflow=true})});
+  var de=document.documentElement;de.classList.add('paged');
+  de.setAttribute('data-pages',String(pages.length));de.setAttribute('data-fit',overflow?'overflow':'ok');
+  return true;
+}
+function go(){try{build()}catch(e){document.documentElement.setAttribute('data-fit','error')}}
+go();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go);addEventListener('load',go);addEventListener('beforeprint',go);
+})();</script>
+</body>
+</html>

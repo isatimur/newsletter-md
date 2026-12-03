@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Newsletter social preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400;1,9..144,600&amp;family=Hanken+Grotesk:wght@500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: #f1f2ef; color: #101418; font-family: "Hanken Grotesk", Arial, sans-serif; position: relative; }
+  .copy { position: absolute; left: 76px; top: 0; bottom: 0; width: 600px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+  .name { font: 500 22px/1 "JetBrains Mono", monospace; letter-spacing: .14em; text-transform: uppercase; color: #b01f17; }
+  h1 { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: 104px; line-height: .98; letter-spacing: -.03em; }
+  h1 em { font-style: italic; font-weight: 400; color: #d4291f; }
+  p { font-size: 29px; line-height: 1.32; color: #4a525c; max-width: 560px; }
+  .tags { font: 500 19px/1 "JetBrains Mono", monospace; display: flex; gap: 14px; margin-top: 6px; }
+  .tags span { border: 2px solid #101418; padding: 8px 12px; }
+  .shot { position: absolute; background: #fff; box-shadow: 0 2px 4px rgba(0,0,0,.1), 0 28px 56px rgba(16,20,24,.28); }
+  .print { width: 340px; right: 270px; top: 56px; transform: rotate(-3deg); }
+  .mail { width: 250px; right: 56px; top: 110px; transform: rotate(3.5deg); border-radius: 6px; overflow: hidden; }
+  img { display: block; width: 100%; }
+  .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 14px; background: #d4291f; }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="name">newsletter-md</div>
+    <h1>Newsletter<em>.</em></h1>
+    <p>Give your agent this month's news, get a newsletter to print and an email that renders everywhere.</p>
+    <div class="tags"><span>agent skill</span><span>zero-dep CLI</span><span>MIT</span></div>
+  </div>
+  <div class="shot print"><img src="../../site/shots/parish.jpg" alt=""></div>
+  <div class="shot mail"><img src="../../site/shots/email-school.jpg" alt=""></div>
+  <div class="bar"></div>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "newsletter-md",
+  "displayName": "Newsletter",
+  "version": "0.1.0",
+  "description": "Give your agent this month's news, get a newsletter to print and an email that renders everywhere. Print, email HTML and plain text, five themes. Install: /plugin marketplace add isatimur/newsletter-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/newsletter-md/",
+  "repository": "https://github.com/isatimur/newsletter-md",
+  "license": "MIT",
+  "keywords": ["newsletter", "email", "print", "html", "agent-skill", "claude-code", "claude-skill"]
+}

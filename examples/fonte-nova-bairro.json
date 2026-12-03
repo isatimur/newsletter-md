@@ -1,0 +1,88 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/newsletter-md/main/schema/newsletter-md.schema.json",
+  "lang": "pt-PT",
+  "theme": "neighbourhood",
+  "paper": "a4",
+  "columns": 2,
+  "preheader": "Limpeza da ribeira, feira de troca de sementes e a nova paragem do autocarro.",
+  "masthead": {
+    "title": "A Voz da Fonte Nova",
+    "tagline": "Notícias da Associação de Moradores do Bairro da Fonte Nova",
+    "issue": "N.º 7",
+    "date": "Março de 2027"
+  },
+  "callout": {
+    "title": "Assembleia geral aberta a todos",
+    "body": "**Sábado, 27 de março, às 17:00**, no salão da associação. Vamos votar o orçamento do ano e escolher a nova direção. Traga um vizinho.",
+    "button": { "label": "Confirmar presença", "url": "https://example.com/fonte-nova/assembleia" }
+  },
+  "sections": [
+    {
+      "title": "No bairro",
+      "articles": [
+        {
+          "title": "Limpeza da ribeira: vamos todos",
+          "byline": "Comissão do Ambiente",
+          "body": "No **domingo, 14 de março**, das 09:00 às 12:00, vamos limpar as margens da ribeira entre a ponte velha e o moinho. A associação traz luvas, sacos e uma carrinha para levar o lixo.\n\nCada pessoa leva calçado fechado e vontade de ajudar. As crianças são bem-vindas, desde que venham com um adulto. No fim há café quente e pão com marmelada no salão.\n\nSe encontrar algo perigoso, como vidros ou latas de tinta, não lhe toque. Avise um dos coordenadores, que usam colete amarelo.",
+          "image": {
+            "src": "images/rows.png",
+            "alt": "Desenho abstrato de fileiras de plantas verdes em terra escura.",
+            "caption": "A horta comunitária, vista de cima, em desenho."
+          }
+        },
+        {
+          "title": "Nova paragem do autocarro na Rua do Moinho",
+          "byline": "Direção",
+          "body": "Depois de dois anos de pedidos, a câmara municipal confirmou uma paragem nova na Rua do Moinho. Vai ficar à frente da padaria, com abrigo e banco.\n\nAs obras devem começar na primavera. A associação vai acompanhar o calendário e dará notícias a cada número d'*A Voz*.",
+          "link": { "label": "Ler a carta da câmara", "url": "https://example.com/fonte-nova/carta-paragem" }
+        }
+      ]
+    },
+    {
+      "title": "Vida de vizinhos",
+      "articles": [
+        {
+          "title": "Feira de troca de sementes",
+          "byline": "Grupo da Horta",
+          "body": "Guarde as sementes que sobraram do verão e traga-as para a feira. Pode levar outras para casa, sem pagar nada.\n\n- Escreva em cada saquinho o nome da planta e o ano\n- Feijões, abóboras e tomates acabam depressa, por isso venha cedo\n- Vasos e canas usados também são bem-vindos\n\nA feira é no **sábado, 20 de março, das 10:00 às 12:00**, junto à horta. Haverá chá e uma mesa para quem quiser aprender a guardar sementes.",
+          "image": {
+            "src": "images/hills.png",
+            "alt": "Desenho abstrato de colinas verdes com um sol baixo e pálido.",
+            "caption": "As colinas por cima do bairro ao fim da tarde."
+          }
+        },
+        {
+          "title": "Procuram-se avós contadores de histórias",
+          "byline": "Biblioteca de Bairro",
+          "body": "Todas as quintas-feiras, às 17:30, a biblioteca recebe as crianças para uma hora de histórias. Faltam vozes. Se gosta de contar, ou de ler em voz alta, fale connosco.\n\nNão precisa de experiência. Precisa de paciência e de um bom final."
+        },
+        {
+          "title": "Cantinho da segurança",
+          "body": "Dois candeeiros da Travessa das Laranjeiras estão fundidos. Já avisámos a câmara. Se vir outro candeeiro sem luz, escreva-nos com a rua e o número do poste: [bairro@example.com](mailto:bairro@example.com).\n\nLembramos que os contentores do lixo só podem ser colocados na rua depois das 20:00."
+        }
+      ]
+    },
+    {
+      "title": "Comércio local",
+      "articles": [
+        {
+          "title": "A padaria abre ao domingo",
+          "body": "A Padaria da Esquina passa a abrir também ao domingo, das 07:00 às 13:00. É uma boa notícia para quem trabalha durante a semana e gosta de pão fresco ao fim de semana."
+        }
+      ]
+    }
+  ],
+  "events": [
+    { "title": "Limpeza da ribeira", "date": "Dom 14 mar", "time": "09:00 às 12:00", "place": "Ponte velha", "note": "Luvas e sacos fornecidos." },
+    { "title": "Feira de troca de sementes", "date": "Sáb 20 mar", "time": "10:00 às 12:00", "place": "Horta comunitária" },
+    { "title": "Assembleia geral", "date": "Sáb 27 mar", "time": "17:00", "place": "Salão da associação", "note": "Votação do orçamento e da nova direção." },
+    { "title": "Hora do conto", "date": "Qui 25 mar", "time": "17:30", "place": "Biblioteca de Bairro" },
+    { "title": "Passeio pelo bairro antigo", "date": "Dom 4 abr", "time": "10:00", "place": "Largo da Fonte", "note": "Duração de uma hora. Sem inscrição." }
+  ],
+  "footer": {
+    "text": "A Voz da Fonte Nova é escrita por moradores voluntários. Envie notícias até ao dia 25 de cada mês.",
+    "address": "Associação de Moradores do Bairro da Fonte Nova, Largo da Fonte 3, 4000-000 Fernhill.",
+    "unsubscribe_url": "https://example.com/fonte-nova/cancelar",
+    "web_url": "https://example.com/fonte-nova/voz-7"
+  }
+}
